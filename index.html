@@ -1,0 +1,636 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Grade 2 English — Lebanon (Semester 1)</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="184a590fcdb88e98===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'light-primary': '#003634',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1E4D4B',
+        'light-on-primary-container': '#8EBDBA',
+        'light-secondary': '#994626',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FF956E',
+        'light-on-secondary-container': '#762C0D',
+        'light-tertiary': '#4A2615',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#643C29',
+        'light-on-tertiary-container': '#DFA88F',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FEF9F0',
+        'light-on-background': '#1D1C16',
+        'light-surface': '#FEF9F0',
+        'light-surface-dim': '#DED9D1',
+        'light-surface-bright': '#FEF9F0',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F8F3EA',
+        'light-surface-container': '#F2EDE5',
+        'light-surface-container-high': '#EDE8DF',
+        'light-surface-container-highest': '#E7E2D9',
+        'light-on-surface': '#1D1C16',
+        'light-surface-variant': '#DCE4E3',
+        'light-on-surface-variant': '#404848',
+        'light-outline': '#707978',
+        'light-outline-variant': '#C0C8C7',
+        'light-inverse-surface': '#32302B',
+        'light-inverse-on-surface': '#F5F0E7',
+        'light-inverse-primary': '#A0CFCC',
+        'light-warning': '#9B4500',
+        'light-on-warning': '#FFFFFF',
+        'light-warning-container': '#FFDBCA',
+        'light-on-warning-container': '#331200',
+        'light-success': '#006D30',
+        'light-on-success': '#FFFFFF',
+        'light-success-container': '#95F8A7',
+        'light-on-success-container': '#00210A',
+        'dark-primary': '#A0CFCC',
+        'dark-on-primary': '#003735',
+        'dark-primary-container': '#1E4D4B',
+        'dark-on-primary-container': '#8EBDBA',
+        'dark-secondary': '#FFB59B',
+        'dark-on-secondary': '#5C1A00',
+        'dark-secondary-container': '#7E3113',
+        'dark-on-secondary-container': '#FFA07F',
+        'dark-tertiary': '#F4BAA0',
+        'dark-on-tertiary': '#4B2716',
+        'dark-tertiary-container': '#643C29',
+        'dark-on-tertiary-container': '#DFA88F',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#15130F',
+        'dark-on-background': '#E7E2D9',
+        'dark-surface': '#15130F',
+        'dark-surface-dim': '#15130F',
+        'dark-surface-bright': '#3B3933',
+        'dark-surface-container-lowest': '#0F0E0A',
+        'dark-surface-container-low': '#1D1C16',
+        'dark-surface-container': '#21201A',
+        'dark-surface-container-high': '#2C2A24',
+        'dark-surface-container-highest': '#36352F',
+        'dark-on-surface': '#E7E2D9',
+        'dark-surface-variant': '#404848',
+        'dark-on-surface-variant': '#C0C8C7',
+        'dark-outline': '#8A9291',
+        'dark-outline-variant': '#404848',
+        'dark-inverse-surface': '#E7E2D9',
+        'dark-inverse-on-surface': '#32302B',
+        'dark-inverse-primary': '#396664',
+        'dark-warning': '#FFB68E',
+        'dark-on-warning': '#532200',
+        'dark-warning-container': '#763300',
+        'dark-on-warning-container': '#FFDBCA',
+        'dark-success': '#79DB8D',
+        'dark-on-success': '#003916',
+        'dark-success-container': '#005323',
+        'dark-on-success-container': '#95F8A7',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Gelasio"', 'sans-serif'],
+        'headline': ['"Gelasio"', 'sans-serif'],
+        'title': ['"Commissioner"', 'sans-serif'],
+        'body': ['"Commissioner"', 'sans-serif'],
+        'label': ['"Commissioner"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '46px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '500' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '500' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Commissioner:wght@400;500;600&amp;family=Gelasio:wght@500;600&amp;family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+    <!-- Top Header -->
+    <header class="sticky top-0 z-20 bg-light-surface border-b border-light-outline-variant px-gutter-lg md:px-page-margin py-gutter-md">
+      <div class="max-w-6xl mx-auto flex flex-wrap items-center justify-between gap-gutter-md">
+        <div class="flex items-center gap-gutter-md">
+          <div class="w-10 h-10 rounded-md bg-light-primary text-light-on-primary flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">menu_book</span>
+          </div>
+          <div class="flex flex-col gap-gutter-xs">
+            <div class="flex flex-wrap items-center gap-gutter-sm">
+              <span class="px-gutter-sm py-gutter-xs rounded-full bg-light-secondary text-light-on-secondary font-label text-label-md" data-design-text-token="label-md">Welcome, Ali</span>
+              <h1 class="font-headline text-headline-md text-light-on-surface text-balance" data-design-text-token="headline-md">
+                Grade 2 English · Lebanon (Semester 1)
+              </h1>
+            </div>
+            <p class="font-body text-body-md text-light-on-surface-variant" dir="rtl" data-design-text-token="body-md">
+              مراجعة سريعة وتفاعلية — الصف الثاني الابتدائي (المنهج اللبناني · الفصل الأول)
+            </p>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-gutter-sm">
+          <div class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full bg-light-surface-container border border-light-outline-variant">
+            <span class="material-symbols-outlined text-[18px] text-light-secondary" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+            <span class="font-mono text-mono-md text-light-on-surface tabular-nums" id="score-display" data-design-text-token="mono-md">0 / 9</span>
+          </div>
+
+          <!-- COMPONENT: button-secondary -->
+          <button data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" id="reset-quiz-btn" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-sm rounded bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">refresh</span>
+            <span data-design-text-token="label-lg">Reset</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 p-gutter-lg md:p-page-margin max-w-6xl w-full mx-auto flex flex-col gap-gutter-xl">
+
+      <!-- Unit Navigation Tabs -->
+      <nav aria-label="Curriculum units" class="flex flex-wrap items-center gap-gutter-sm">
+        <!-- COMPONENT: chip-filter -->
+        <button data-component-id="chip-filter" data-component-type="chip" data-component-variant="filter" data-unit-tab="unit-1" aria-pressed="true" type="button" class="unit-tab inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full bg-light-primary text-light-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">family_restroom</span>
+          <span data-design-text-token="label-lg">Unit 1: Family &amp; School</span>
+        </button>
+
+        <!-- COMPONENT: chip-filter-unselected -->
+        <button data-component-id="chip-filter-unselected" data-component-type="chip" data-component-variant="filter" data-unit-tab="unit-2" aria-pressed="false" type="button" class="unit-tab inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full bg-light-surface-container text-light-on-surface-variant font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-high focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">palette</span>
+          <span data-design-text-token="label-lg">Unit 2: Colors, Numbers &amp; Body</span>
+        </button>
+
+        <button data-component-id="chip-filter-unselected" data-component-type="chip" data-component-variant="filter" data-unit-tab="unit-3" aria-pressed="false" type="button" class="unit-tab inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full bg-light-surface-container text-light-on-surface-variant font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-high focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">spellcheck</span>
+          <span data-design-text-token="label-lg">Unit 3: Phonics &amp; Grammar</span>
+        </button>
+      </nav>
+
+      <!-- UNIT 1: FAMILY & SCHOOL -->
+      <section id="unit-1" class="unit-panel grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+        <!-- Left: Tap-to-Listen Vocabulary & Phrases -->
+        <div class="lg:col-span-7 flex flex-col gap-gutter-md">
+          <div class="flex items-center justify-between">
+            <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Key Words &amp; Greetings</h2>
+            <span class="font-label text-label-md text-light-on-surface-variant" dir="rtl" data-design-text-token="label-md">اضغط لسماع النطق</span>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md items-stretch">
+            <!-- Word Card 1 -->
+            <article class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md flex items-center justify-between gap-gutter-sm">
+              <div class="flex flex-col gap-gutter-xs">
+                <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Hello! Good morning.</span>
+                <span class="font-body text-body-md text-light-on-surface-variant" dir="rtl" data-design-text-token="body-md">مرحباً! صباح الخير</span>
+              </div>
+              <button type="button" data-speak="Hello! Good morning." aria-label="Listen to Hello! Good morning." class="speak-card inline-flex items-center justify-center w-9 h-9 rounded text-light-primary hover:bg-light-surface-container transition-colors duration-state-change shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">volume_up</span>
+              </button>
+            </article>
+
+            <!-- Word Card 2 -->
+            <article class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md flex items-center justify-between gap-gutter-sm">
+              <div class="flex flex-col gap-gutter-xs">
+                <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">What is your name?</span>
+                <span class="font-body text-body-md text-light-on-surface-variant" dir="rtl" data-design-text-token="body-md">ما اسمك؟ (My name is...)</span>
+              </div>
+              <button type="button" data-speak="What is your name? My name is Rami." aria-label="Listen to What is your name?" class="speak-card inline-flex items-center justify-center w-9 h-9 rounded text-light-primary hover:bg-light-surface-container transition-colors duration-state-change shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">volume_up</span>
+              </button>
+            </article>
+
+            <!-- Word Card 3 -->
+            <article class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md flex items-center justify-between gap-gutter-sm">
+              <div class="flex flex-col gap-gutter-xs">
+                <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Mother / Father</span>
+                <span class="font-body text-body-md text-light-on-surface-variant" dir="rtl" data-design-text-token="body-md">أم / أب</span>
+              </div>
+              <button type="button" data-speak="Mother and father" aria-label="Listen to Mother and father" class="speak-card inline-flex items-center justify-center w-9 h-9 rounded text-light-primary hover:bg-light-surface-container transition-colors duration-state-change shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">volume_up</span>
+              </button>
+            </article>
+
+            <!-- Word Card 4 -->
+            <article class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md flex items-center justify-between gap-gutter-sm">
+              <div class="flex flex-col gap-gutter-xs">
+                <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Brother / Sister</span>
+                <span class="font-body text-body-md text-light-on-surface-variant" dir="rtl" data-design-text-token="body-md">أخ / أخت</span>
+              </div>
+              <button type="button" data-speak="Brother and sister" aria-label="Listen to Brother and sister" class="speak-card inline-flex items-center justify-center w-9 h-9 rounded text-light-primary hover:bg-light-surface-container transition-colors duration-state-change shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">volume_up</span>
+              </button>
+            </article>
+
+            <!-- Word Card 5 -->
+            <article class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md flex items-center justify-between gap-gutter-sm">
+              <div class="flex flex-col gap-gutter-xs">
+                <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Book / Pencil / Bag</span>
+                <span class="font-body text-body-md text-light-on-surface-variant" dir="rtl" data-design-text-token="body-md">كتاب / قلم رصاص / حقيبة</span>
+              </div>
+              <button type="button" data-speak="Book, pencil, and school bag" aria-label="Listen to Book, pencil, and school bag" class="speak-card inline-flex items-center justify-center w-9 h-9 rounded text-light-primary hover:bg-light-surface-container transition-colors duration-state-change shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">volume_up</span>
+              </button>
+            </article>
+
+            <!-- Word Card 6 -->
+            <article class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md flex items-center justify-between gap-gutter-sm">
+              <div class="flex flex-col gap-gutter-xs">
+                <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Desk / Chair / Ruler</span>
+                <span class="font-body text-body-md text-light-on-surface-variant" dir="rtl" data-design-text-token="body-md">مقعد / كرسي / مسطرة</span>
+              </div>
+              <button type="button" data-speak="Desk, chair, and ruler" aria-label="Listen to Desk, chair, and ruler" class="speak-card inline-flex items-center justify-center w-9 h-9 rounded text-light-primary hover:bg-light-surface-container transition-colors duration-state-change shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">volume_up</span>
+              </button>
+            </article>
+          </div>
+        </div>
+
+        <!-- Right: Unit 1 Quick Practice -->
+        <div class="lg:col-span-5 flex flex-col gap-gutter-md">
+          <div class="flex items-center justify-between">
+            <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Quick Check</h2>
+            <span class="font-label text-label-md text-light-on-surface-variant" dir="rtl" data-design-text-token="label-md">اختبار سريع</span>
+          </div>
+
+          <div class="flex flex-col gap-gutter-md">
+            <!-- Q1 -->
+            <article class="quiz-card bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-sm" data-answer="name">
+              <p class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">1. &#34;What is your ___?&#34; — &#34;My name is Maya.&#34;</p>
+              <div class="grid grid-cols-3 gap-gutter-xs">
+                <button type="button" data-choice="age" class="quiz-opt px-gutter-sm py-gutter-xs rounded bg-light-surface-container text-light-on-surface font-label text-label-lg hover:bg-light-surface-container-high"><span data-design-text-token="label-lg">age</span></button>
+                <button type="button" data-choice="name" class="quiz-opt px-gutter-sm py-gutter-xs rounded bg-light-surface-container text-light-on-surface font-label text-label-lg hover:bg-light-surface-container-high"><span data-design-text-token="label-lg">name</span></button>
+                <button type="button" data-choice="book" class="quiz-opt px-gutter-sm py-gutter-xs rounded bg-light-surface-container text-light-on-surface font-label text-label-lg hover:bg-light-surface-container-high"><span data-design-text-token="label-lg">book</span></button>
+              </div>
+              <p class="quiz-feedback font-body text-body-md text-light-on-surface-variant hidden" data-design-text-token="body-md"></p>
+            </article>
+
+            <!-- Q2 -->
+            <article class="quiz-card bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-sm" data-answer="ruler">
+              <p class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">2. Which one do we use to draw a straight line?</p>
+              <div class="grid grid-cols-3 gap-gutter-xs">
+                <button type="button" data-choice="chair" class="quiz-opt px-gutter-sm py-gutter-xs rounded bg-light-surface-container text-light-on-surface font-label text-label-lg hover:bg-light-surface-container-high"><span data-design-text-token="label-lg">chair</span></button>
+                <button type="button" data-choice="bag" class="quiz-opt px-gutter-sm py-gutter-xs rounded bg-light-surface-container text-light-on-surface font-label text-label-lg hover:bg-light-surface-container-high"><span data-design-text-token="label-lg">bag</span></button>
+                <button type="button" data-choice="ruler" class="quiz-opt px-gutter-sm py-gutter-xs rounded bg-light-surface-container text-light-on-surface font-label text-label-lg hover:bg-light-surface-container-high"><span data-design-text-token="label-lg">ruler</span></button>
+              </div>
+              <p class="quiz-feedback font-body text-body-md text-light-on-surface-variant hidden" data-design-text-token="body-md"></p>
+            </article>
+
+            <!-- Q3 -->
+            <article class="quiz-card bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-sm" data-answer="sister">
+              <p class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">3. My mother&#39;s daughter is my ___.</p>
+              <div class="grid grid-cols-3 gap-gutter-xs">
+                <button type="button" data-choice="brother" class="quiz-opt px-gutter-sm py-gutter-xs rounded bg-light-surface-container text-light-on-surface font-label text-label-lg hover:bg-light-surface-container-high"><span data-design-text-token="label-lg">brother</span></button>
+                <button type="button" data-choice="sister" class="quiz-opt px-gutter-sm py-gutter-xs rounded bg-light-surface-container text-light-on-surface font-label text-label-lg hover:bg-light-surface-container-high"><span data-design-text-token="label-lg">sister</span></button>
+                <button type="button" data-choice="father" class="quiz-opt px-gutter-sm py-gutter-xs rounded bg-light-surface-container text-light-on-surface font-label text-label-lg hover:bg-light-surface-container-high"><span data-design-text-token="label-lg">father</span></button>
+              </div>
+              <p class="quiz-feedback font-body text-body-md text-light-on-surface-variant hidden" data-design-text-token="body-md"></p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- UNIT 2: COLORS, NUMBERS & BODY -->
+      <section id="unit-2" class="unit-panel hidden grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+        <div class="lg:col-span-7 flex flex-col gap-gutter-md">
+          <div class="flex items-center justify-between">
+            <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Colors, Numbers (1–20) &amp; Body</h2>
+            <span class="font-label text-label-md text-light-on-surface-variant" dir="rtl" data-design-text-token="label-md">اضغط لسماع النطق</span>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md items-stretch">
+            <div role="button" tabindex="0" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" data-speak="Red, blue, yellow, and green" class="speak-card cursor-pointer text-left h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md flex items-center justify-between gap-gutter-sm transition-colors duration-state-change hover:bg-light-surface-container-low focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+              <div class="flex flex-col gap-gutter-xs">
+                <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Red · Blue · Yellow · Green</span>
+                <span class="font-body text-body-md text-light-on-surface-variant" dir="rtl" data-design-text-token="body-md">أحمر · أزرق · أصفر · أخضر</span>
+              </div>
+              <span class="material-symbols-outlined text-[20px] text-light-primary shrink-0" aria-hidden="true">volume_up</span>
+            </div>
+
+            <div role="button" tabindex="0" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" data-speak="One, two, three, four, five, ten, fifteen, twenty" class="speak-card cursor-pointer text-left h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md flex items-center justify-between gap-gutter-sm transition-colors duration-state-change hover:bg-light-surface-container-low focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+              <div class="flex flex-col gap-gutter-xs">
+                <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Numbers 1 to 20</span>
+                <span class="font-body text-body-md text-light-on-surface-variant" dir="rtl" data-design-text-token="body-md">الأرقام من 1 إلى 20 (ten, fifteen, twenty)</span>
+              </div>
+              <span class="material-symbols-outlined text-[20px] text-light-primary shrink-0" aria-hidden="true">volume_up</span>
+            </div>
+
+            <div role="button" tabindex="0" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" data-speak="Head, eyes, ears, nose, and mouth" class="speak-card cursor-pointer text-left h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md flex items-center justify-between gap-gutter-sm transition-colors duration-state-change hover:bg-light-surface-container-low focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+              <div class="flex flex-col gap-gutter-xs">
+                <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Head · Eyes · Ears · Nose</span>
+                <span class="font-body text-body-md text-light-on-surface-variant" dir="rtl" data-design-text-token="body-md">رأس · عيون · أذنان · أنف</span>
+              </div>
+              <span class="material-symbols-outlined text-[20px] text-light-primary shrink-0" aria-hidden="true">volume_up</span>
+            </div>
+
+            <div role="button" tabindex="0" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" data-speak="I have two hands and ten fingers" class="speak-card cursor-pointer text-left h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md flex items-center justify-between gap-gutter-sm transition-colors duration-state-change hover:bg-light-surface-container-low focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+              <div class="flex flex-col gap-gutter-xs">
+                <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">I have two hands.</span>
+                <span class="font-body text-body-md text-light-on-surface-variant" dir="rtl" data-design-text-token="body-md">لديّ يدان وعشرة أصابع</span>
+              </div>
+              <span class="material-symbols-outlined text-[20px] text-light-primary shrink-0" aria-hidden="true">volume_up</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-5 flex flex-col gap-gutter-md">
+          <div class="flex items-center justify-between">
+            <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Quick Check</h2>
+            <span class="font-label text-label-md text-light-on-surface-variant" dir="rtl" data-design-text-token="label-md">اختبار سريع</span>
+          </div>
+
+          <div class="flex flex-col gap-gutter-md">
+            <article class="quiz-card bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-sm" data-answer="eyes">
+              <p class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">4. I see with my ___.</p>
+              <div class="grid grid-cols-3 gap-gutter-xs">
+                <button type="button" data-choice="ears" class="quiz-opt px-gutter-sm py-gutter-xs rounded bg-light-surface-container text-light-on-surface font-label text-label-lg hover:bg-light-surface-container-high"><span data-design-text-token="label-lg">ears</span></button>
+                <button type="button" data-choice="eyes" class="quiz-opt px-gutter-sm py-gutter-xs rounded bg-light-surface-container text-light-on-surface font-label text-label-lg hover:bg-light-surface-container-high"><span data-design-text-token="label-lg">eyes</span></button>
+                <button type="button" data-choice="nose" class="quiz-opt px-gutter-sm py-gutter-xs rounded bg-light-surface-container text-light-on-surface font-label text-label-lg hover:bg-light-surface-container-high"><span data-design-text-token="label-lg">nose</span></button>
+              </div>
+              <p class="quiz-feedback font-body text-body-md text-light-on-surface-variant hidden" data-design-text-token="body-md"></p>
+            </article>
+
+            <article class="quiz-card bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-sm" data-answer="green">
+              <p class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">5. The cedar tree on the flag is ___.</p>
+              <div class="grid grid-cols-3 gap-gutter-xs">
+                <button type="button" data-choice="green" class="quiz-opt px-gutter-sm py-gutter-xs rounded bg-light-surface-container text-light-on-surface font-label text-label-lg hover:bg-light-surface-container-high"><span data-design-text-token="label-lg">green</span></button>
+                <button type="button" data-choice="yellow" class="quiz-opt px-gutter-sm py-gutter-xs rounded bg-light-surface-container text-light-on-surface font-label text-label-lg hover:bg-light-surface-container-high"><span data-design-text-token="label-lg">yellow</span></button>
+                <button type="button" data-choice="blue" class="quiz-opt px-gutter-sm py-gutter-xs rounded bg-light-surface-container text-light-on-surface font-label text-label-lg hover:bg-light-surface-container-high"><span data-design-text-token="label-lg">blue</span></button>
+              </div>
+              <p class="quiz-feedback font-body text-body-md text-light-on-surface-variant hidden" data-design-text-token="body-md"></p>
+            </article>
+
+            <article class="quiz-card bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-sm" data-answer="twelve">
+              <p class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">6. Ten + two = ___</p>
+              <div class="grid grid-cols-3 gap-gutter-xs">
+                <button type="button" data-choice="eleven" class="quiz-opt px-gutter-sm py-gutter-xs rounded bg-light-surface-container text-light-on-surface font-label text-label-lg hover:bg-light-surface-container-high"><span data-design-text-token="label-lg">eleven</span></button>
+                <button type="button" data-choice="twelve" class="quiz-opt px-gutter-sm py-gutter-xs rounded bg-light-surface-container text-light-on-surface font-label text-label-lg hover:bg-light-surface-container-high"><span data-design-text-token="label-lg">twelve</span></button>
+                <button type="button" data-choice="twenty" class="quiz-opt px-gutter-sm py-gutter-xs rounded bg-light-surface-container text-light-on-surface font-label text-label-lg hover:bg-light-surface-container-high"><span data-design-text-token="label-lg">twenty</span></button>
+              </div>
+              <p class="quiz-feedback font-body text-body-md text-light-on-surface-variant hidden" data-design-text-token="body-md"></p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- UNIT 3: PHONICS & GRAMMAR -->
+      <section id="unit-3" class="unit-panel hidden grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+        <div class="lg:col-span-7 flex flex-col gap-gutter-md">
+          <div class="flex items-center justify-between">
+            <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Short Vowels &amp; Grammar Rules</h2>
+            <span class="font-label text-label-md text-light-on-surface-variant" dir="rtl" data-design-text-token="label-md">الصوتيات والقواعد</span>
+          </div>
+
+          <!-- Short Vowels Strip -->
+          <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-sm">
+            <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Short Vowels (a · e · i · o · u)</span>
+            <div class="grid grid-cols-2 sm:grid-cols-5 gap-gutter-sm">
+              <div role="button" tabindex="0" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" data-speak="a, cat" class="speak-card cursor-pointer p-gutter-sm rounded bg-light-surface-container-low border border-light-outline-variant flex flex-col items-center gap-gutter-xs hover:bg-light-surface-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+                <span class="font-mono text-mono-md text-light-secondary" data-design-text-token="mono-md">a</span>
+                <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">cat</span>
+              </div>
+              <div role="button" tabindex="0" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" data-speak="e, pen" class="speak-card cursor-pointer p-gutter-sm rounded bg-light-surface-container-low border border-light-outline-variant flex flex-col items-center gap-gutter-xs hover:bg-light-surface-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+                <span class="font-mono text-mono-md text-light-secondary" data-design-text-token="mono-md">e</span>
+                <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">pen</span>
+              </div>
+              <div role="button" tabindex="0" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" data-speak="i, sit" class="speak-card cursor-pointer p-gutter-sm rounded bg-light-surface-container-low border border-light-outline-variant flex flex-col items-center gap-gutter-xs hover:bg-light-surface-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+                <span class="font-mono text-mono-md text-light-secondary" data-design-text-token="mono-md">i</span>
+                <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">sit</span>
+              </div>
+              <div role="button" tabindex="0" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" data-speak="o, dog" class="speak-card cursor-pointer p-gutter-sm rounded bg-light-surface-container-low border border-light-outline-variant flex flex-col items-center gap-gutter-xs hover:bg-light-surface-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+                <span class="font-mono text-mono-md text-light-secondary" data-design-text-token="mono-md">o</span>
+                <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">dog</span>
+              </div>
+              <div role="button" tabindex="0" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" data-speak="u, sun" class="speak-card cursor-pointer p-gutter-sm rounded bg-light-surface-container-low border border-light-outline-variant flex flex-col items-center gap-gutter-xs hover:bg-light-surface-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+                <span class="font-mono text-mono-md text-light-secondary" data-design-text-token="mono-md">u</span>
+                <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">sun</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Grammar Rule Cards -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md items-stretch">
+            <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-xs h-full">
+              <span class="font-title text-title-md text-light-primary" data-design-text-token="title-md">a / an</span>
+              <p class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">Use <strong>an</strong> before vowels (a, e, i, o, u): <em>an apple</em>, <em>a book</em>.</p>
+              <p class="font-body text-body-md text-light-on-surface-variant" dir="rtl" data-design-text-token="body-md">نستخدم an قبل أحرف العلة</p>
+            </article>
+
+            <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-xs h-full">
+              <span class="font-title text-title-md text-light-primary" data-design-text-token="title-md">am / is / are</span>
+              <p class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md"><strong>I am</strong> · <strong>He/She/It is</strong> · <strong>They/We are</strong></p>
+              <p class="font-body text-body-md text-light-on-surface-variant" dir="rtl" data-design-text-token="body-md">للمفرد is وللجمع are</p>
+            </article>
+          </div>
+        </div>
+
+        <div class="lg:col-span-5 flex flex-col gap-gutter-md">
+          <div class="flex items-center justify-between">
+            <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Quick Check</h2>
+            <span class="font-label text-label-md text-light-on-surface-variant" dir="rtl" data-design-text-token="label-md">اختبار سريع</span>
+          </div>
+
+          <div class="flex flex-col gap-gutter-md">
+            <article class="quiz-card bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-sm" data-answer="an">
+              <p class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">7. I eat ___ apple every morning.</p>
+              <div class="grid grid-cols-2 gap-gutter-xs">
+                <button type="button" data-choice="a" class="quiz-opt px-gutter-sm py-gutter-xs rounded bg-light-surface-container text-light-on-surface font-label text-label-lg hover:bg-light-surface-container-high"><span data-design-text-token="label-lg">a</span></button>
+                <button type="button" data-choice="an" class="quiz-opt px-gutter-sm py-gutter-xs rounded bg-light-surface-container text-light-on-surface font-label text-label-lg hover:bg-light-surface-container-high"><span data-design-text-token="label-lg">an</span></button>
+              </div>
+              <p class="quiz-feedback font-body text-body-md text-light-on-surface-variant hidden" data-design-text-token="body-md"></p>
+            </article>
+
+            <article class="quiz-card bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-sm" data-answer="am">
+              <p class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">8. I ___ seven years old.</p>
+              <div class="grid grid-cols-3 gap-gutter-xs">
+                <button type="button" data-choice="am" class="quiz-opt px-gutter-sm py-gutter-xs rounded bg-light-surface-container text-light-on-surface font-label text-label-lg hover:bg-light-surface-container-high"><span data-design-text-token="label-lg">am</span></button>
+                <button type="button" data-choice="is" class="quiz-opt px-gutter-sm py-gutter-xs rounded bg-light-surface-container text-light-on-surface font-label text-label-lg hover:bg-light-surface-container-high"><span data-design-text-token="label-lg">is</span></button>
+                <button type="button" data-choice="are" class="quiz-opt px-gutter-sm py-gutter-xs rounded bg-light-surface-container text-light-on-surface font-label text-label-lg hover:bg-light-surface-container-high"><span data-design-text-token="label-lg">are</span></button>
+              </div>
+              <p class="quiz-feedback font-body text-body-md text-light-on-surface-variant hidden" data-design-text-token="body-md"></p>
+            </article>
+
+            <article class="quiz-card bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-sm" data-answer="books">
+              <p class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">9. One book, three ___.</p>
+              <div class="grid grid-cols-2 gap-gutter-xs">
+                <button type="button" data-choice="book" class="quiz-opt px-gutter-sm py-gutter-xs rounded bg-light-surface-container text-light-on-surface font-label text-label-lg hover:bg-light-surface-container-high"><span data-design-text-token="label-lg">book</span></button>
+                <button type="button" data-choice="books" class="quiz-opt px-gutter-sm py-gutter-xs rounded bg-light-surface-container text-light-on-surface font-label text-label-lg hover:bg-light-surface-container-high"><span data-design-text-token="label-lg">books</span></button>
+              </div>
+              <p class="quiz-feedback font-body text-body-md text-light-on-surface-variant hidden" data-design-text-token="body-md"></p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+  <script>
+    (function () {
+      // Unit tab switching
+      var unitTabs = document.querySelectorAll('.unit-tab');
+      var unitPanels = document.querySelectorAll('.unit-panel');
+
+      unitTabs.forEach(function (tab) {
+        tab.addEventListener('click', function () {
+          var targetId = tab.getAttribute('data-unit-tab');
+          unitTabs.forEach(function (t) {
+            var active = t === tab;
+            t.setAttribute('aria-pressed', active ? 'true' : 'false');
+            if (active) {
+              t.classList.remove('bg-light-surface-container', 'text-light-on-surface-variant');
+              t.classList.add('bg-light-primary', 'text-light-on-primary');
+            } else {
+              t.classList.remove('bg-light-primary', 'text-light-on-primary');
+              t.classList.add('bg-light-surface-container', 'text-light-on-surface-variant');
+            }
+          });
+          unitPanels.forEach(function (panel) {
+            if (panel.id === targetId) {
+              panel.classList.remove('hidden');
+            } else {
+              panel.classList.add('hidden');
+            }
+          });
+        });
+      });
+
+      // Speech synthesis for tap-to-listen flashcards
+      function speakCard(card) {
+        var text = card.getAttribute('data-speak');
+        if (text && 'speechSynthesis' in window) {
+          try {
+            window.speechSynthesis.cancel();
+            var utter = new SpeechSynthesisUtterance(text);
+            utter.lang = 'en-US';
+            utter.rate = 0.85;
+            window.speechSynthesis.speak(utter);
+          } catch (e) {}
+        }
+      }
+
+      var speakCards = document.querySelectorAll('.speak-card');
+      speakCards.forEach(function (card) {
+        card.addEventListener('click', function () { speakCard(card); });
+        card.addEventListener('keydown', function (e) {
+          if (e.key === 'Enter' || e.key === ' ') {
+            e.preventDefault();
+            speakCard(card);
+          }
+        });
+      });
+
+      // Interactive quiz logic
+      var scoreDisplay = document.getElementById('score-display');
+      var quizCards = document.querySelectorAll('.quiz-card');
+      var resetBtn = document.getElementById('reset-quiz-btn');
+
+      function updateScore() {
+        var correctCount = document.querySelectorAll('.quiz-card[data-solved="true"]').length;
+        scoreDisplay.textContent = correctCount + ' / 9';
+      }
+
+      quizCards.forEach(function (card) {
+        var answer = card.getAttribute('data-answer');
+        var feedback = card.querySelector('.quiz-feedback');
+        var opts = card.querySelectorAll('.quiz-opt');
+
+        opts.forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            var choice = btn.getAttribute('data-choice');
+            opts.forEach(function (b) {
+              b.classList.remove('bg-light-success', 'text-light-on-success', 'bg-light-error', 'text-light-on-error');
+              b.classList.add('bg-light-surface-container', 'text-light-on-surface');
+            });
+            feedback.classList.remove('hidden', 'text-light-success', 'text-light-error');
+
+            if (choice === answer) {
+              btn.classList.remove('bg-light-surface-container', 'text-light-on-surface');
+              btn.classList.add('bg-light-success', 'text-light-on-success');
+              card.setAttribute('data-solved', 'true');
+              feedback.textContent = 'Great job! إجابة صحيحة';
+              feedback.classList.add('text-light-success');
+            } else {
+              btn.classList.remove('bg-light-surface-container', 'text-light-on-surface');
+              btn.classList.add('bg-light-error', 'text-light-on-error');
+              card.removeAttribute('data-solved');
+              feedback.textContent = 'Try again — حاول مرة أخرى';
+              feedback.classList.add('text-light-error');
+            }
+            updateScore();
+          });
+        });
+      });
+
+      if (resetBtn) {
+        resetBtn.addEventListener('click', function () {
+          quizCards.forEach(function (card) {
+            card.removeAttribute('data-solved');
+            var feedback = card.querySelector('.quiz-feedback');
+            feedback.classList.add('hidden');
+            feedback.textContent = '';
+            card.querySelectorAll('.quiz-opt').forEach(function (b) {
+              b.classList.remove('bg-light-success', 'text-light-on-success', 'bg-light-error', 'text-light-on-error');
+              b.classList.add('bg-light-surface-container', 'text-light-on-surface');
+            });
+          });
+          updateScore();
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>
