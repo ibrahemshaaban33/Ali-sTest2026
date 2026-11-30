@@ -185,7 +185,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         <div class="flex items-center gap-gutter-sm">
           <div class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full bg-light-surface-container border border-light-outline-variant">
             <span class="material-symbols-outlined text-[18px] text-light-secondary" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
-            <span class="font-mono text-mono-md text-light-on-surface tabular-nums" id="score-display" data-design-text-token="mono-md">0 / 9</span>
+            <span class="font-mono text-mono-md text-light-on-surface tabular-nums" id="score-display" data-design-text-token="mono-md">0 / 12</span>
           </div>
 
           <!-- COMPONENT: button-secondary -->
@@ -217,6 +217,11 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         <button data-component-id="chip-filter-unselected" data-component-type="chip" data-component-variant="filter" data-unit-tab="unit-3" aria-pressed="false" type="button" class="unit-tab inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full bg-light-surface-container text-light-on-surface-variant font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-high focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
           <span class="material-symbols-outlined text-[18px]" aria-hidden="true">spellcheck</span>
           <span data-design-text-token="label-lg">Unit 3: Phonics &amp; Grammar</span>
+        </button>
+
+        <button data-component-id="chip-filter-unselected" data-component-type="chip" data-component-variant="filter" data-unit-tab="unit-4" aria-pressed="false" type="button" class="unit-tab inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full bg-light-surface-container text-light-on-surface-variant font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-high focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">account_tree</span>
+          <span data-design-text-token="label-lg">Unit 4: Subject · Verb · Object</span>
         </button>
       </nav>
 
@@ -486,7 +491,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
                 <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">pen</span>
               </div>
               <div role="button" tabindex="0" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" data-speak="i, sit" class="speak-card cursor-pointer p-gutter-sm rounded bg-light-surface-container-low border border-light-outline-variant flex flex-col items-center gap-gutter-xs hover:bg-light-surface-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
-                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDWFa7pifxZ9Gy9iwRrtMlVas0-KYm23BZEvDpWi8KF4MPQ8x7iQmkb3ojLtEaCMS9jM7ZIzEr9bcZ1j-1BLWFP_VgP-lHei8Q9RShI5frWrZh51-e9yCt-Swd5ki7Qf38nC5edNq2A05VqL_7wKPgl-IjhlcglwgP-C1Hqow1OZKJcSxJLLX12dVmJcxAMkLF6CbbYzw3vIkt7iE76NfDTe_68q7YZ5IXWddJ4zRZ3XQ" alt="Child sitting" class="w-14 h-14 rounded object-cover border border-light-outline-variant" data-stitch-original-src="dd62c907961df627===../../images/g2_sit.jpg">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCXR0dJ_2ntDvdHmAU6XC__6pnsaUfAUZp4Gy0pkOurNFujQIi60on507hCwEHeY4vnKGrcL11sfsri7KylBoIrMLydXw1S05_dz1MaKjEpHV_Ha31v65dR6Lemqx2qwH4DhTcH8axJXeBy7EipQcGA0wdQLxyCRAKph-lOBXJnl3F0exjcudgdXvb_mk6ThHre1lLrjN9sjusIUYvqUhd4x6HHNFx3Xr7RzLxpeSojgQ" alt="Child sitting" class="w-14 h-14 rounded object-cover border border-light-outline-variant" data-stitch-original-src="48761c3dc346ffdd===../../images/g2_sit.jpg">
                 <span class="font-mono text-mono-md text-light-secondary" data-design-text-token="mono-md">i</span>
                 <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">sit</span>
               </div>
@@ -550,6 +555,130 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
               <div class="grid grid-cols-2 gap-gutter-xs">
                 <button type="button" data-choice="book" class="quiz-opt px-gutter-sm py-gutter-xs rounded bg-light-surface-container text-light-on-surface font-label text-label-lg hover:bg-light-surface-container-high"><span data-design-text-token="label-lg">book</span></button>
                 <button type="button" data-choice="books" class="quiz-opt px-gutter-sm py-gutter-xs rounded bg-light-surface-container text-light-on-surface font-label text-label-lg hover:bg-light-surface-container-high"><span data-design-text-token="label-lg">books</span></button>
+              </div>
+              <p class="quiz-feedback font-body text-body-md text-light-on-surface-variant hidden" data-design-text-token="body-md"></p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- UNIT 4: SUBJECT, VERB, OBJECT -->
+      <section id="unit-4" class="unit-panel hidden grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+        <div class="lg:col-span-7 flex flex-col gap-gutter-md">
+          <div class="flex items-center justify-between">
+            <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Sentence Parts: Subject · Verb · Object</h2>
+            <span class="font-label text-label-md text-light-on-surface-variant" dir="rtl" data-design-text-token="label-md">الفاعل · الفعل · المفعول به</span>
+          </div>
+
+          <!-- 3-Part Explanation Cards -->
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-gutter-sm items-stretch">
+            <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-xs h-full">
+              <span class="px-gutter-sm py-gutter-xs rounded-full bg-light-primary text-light-on-primary font-label text-label-md self-start" data-design-text-token="label-md">Subject · الفاعل</span>
+              <p class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">Who does the action (person or animal).</p>
+              <p class="font-body text-body-md text-light-on-surface-variant" dir="rtl" data-design-text-token="body-md">من قام بالفعل (Ali, Maya, The cat)</p>
+            </article>
+
+            <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-xs h-full">
+              <span class="px-gutter-sm py-gutter-xs rounded-full bg-light-secondary text-light-on-secondary font-label text-label-md self-start" data-design-text-token="label-md">Verb · الفعل</span>
+              <p class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">The action word (what they do).</p>
+              <p class="font-body text-body-md text-light-on-surface-variant" dir="rtl" data-design-text-token="body-md">الحركة أو العمل (reads, eats, plays)</p>
+            </article>
+
+            <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-xs h-full">
+              <span class="px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container text-light-on-surface font-label text-label-md self-start" data-design-text-token="label-md">Object · المفعول به</span>
+              <p class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">What receives the action.</p>
+              <p class="font-body text-body-md text-light-on-surface-variant" dir="rtl" data-design-text-token="body-md">الشيء الذي وقع عليه الفعل (a book, an apple)</p>
+            </article>
+          </div>
+
+          <!-- Illustrated Sentence Examples -->
+          <div class="flex flex-col gap-gutter-sm">
+            <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md flex items-center justify-between gap-gutter-md">
+              <div class="flex items-center gap-gutter-sm min-w-0">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrA39VtlRQpBXszAXrfN2PpUODzA_OeFdWG5tB3eROwHoKbIZ_z2Oxwf3lTt3KlovFM0MVtgxgQpea0Kc5U28hD8Gfy2pMf8DrosjLeLDq4L-ggcnbbAb5B66Thj7dQeGJIM05OgfXAdpvLlAndlYGRDhQmRSxKj4zFgrRVZ4SEfoqo_pjNxpClsaKnzlDXrJzakBV6EgIsfVtxpwJsoCTlThWMEUxJmFosodCgsBz7go2KXG4K1ep5b" alt="Ali reads a book" class="w-12 h-12 rounded object-cover shrink-0 border border-light-outline-variant" data-stitch-original-src="de5501fe9e1fac75===../../images/g2_school_bag.jpg">
+                <div class="flex flex-col gap-gutter-xs min-w-0">
+                  <div class="flex flex-wrap items-center gap-gutter-xs">
+                    <span class="px-gutter-sm py-gutter-xs rounded bg-light-primary text-light-on-primary font-label text-label-md" data-design-text-token="label-md">Ali</span>
+                    <span class="px-gutter-sm py-gutter-xs rounded bg-light-secondary text-light-on-secondary font-label text-label-md" data-design-text-token="label-md">reads</span>
+                    <span class="px-gutter-sm py-gutter-xs rounded bg-light-surface-container text-light-on-surface font-label text-label-md" data-design-text-token="label-md">a book.</span>
+                  </div>
+                  <span class="font-body text-body-md text-light-on-surface-variant" dir="rtl" data-design-text-token="body-md">علي (فاعل) · يقرأ (فعل) · كتاباً (مفعول به)</span>
+                </div>
+              </div>
+              <button type="button" data-speak="Ali reads a book." aria-label="Listen to Ali reads a book." class="speak-card inline-flex items-center justify-center w-9 h-9 rounded text-light-primary hover:bg-light-surface-container transition-colors duration-state-change shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">volume_up</span>
+              </button>
+            </article>
+
+            <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md flex items-center justify-between gap-gutter-md">
+              <div class="flex items-center gap-gutter-sm min-w-0">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBb0bS-ml_WILmmUxVIHh5B1F-9uIwJrBkoveeU6Azlx0s1tt5L65HkCGZW3fUb2CNqFrSh5PwH40LNrmK4D3IeC_t7CDNim7XvjxL5Y6ZAlsQqn-ZJOv-lAvIwt7r-pzBQA8l5B6sYVuV4YSZ9WVGfa9mIBJ8NNv_vz7sQLvnL9_lAqA2041OqBN_ALbnl7kEYv0itwns4GO-Fz8DCrTXbnozU_fXHsmNugIHReqxlxQ" alt="The cat sees a pen" class="w-12 h-12 rounded object-cover shrink-0 border border-light-outline-variant" data-stitch-original-src="ebb2e78a26ad3e15===../../images/g2_cat.jpg">
+                <div class="flex flex-col gap-gutter-xs min-w-0">
+                  <div class="flex flex-wrap items-center gap-gutter-xs">
+                    <span class="px-gutter-sm py-gutter-xs rounded bg-light-primary text-light-on-primary font-label text-label-md" data-design-text-token="label-md">The cat</span>
+                    <span class="px-gutter-sm py-gutter-xs rounded bg-light-secondary text-light-on-secondary font-label text-label-md" data-design-text-token="label-md">sees</span>
+                    <span class="px-gutter-sm py-gutter-xs rounded bg-light-surface-container text-light-on-surface font-label text-label-md" data-design-text-token="label-md">a pen.</span>
+                  </div>
+                  <span class="font-body text-body-md text-light-on-surface-variant" dir="rtl" data-design-text-token="body-md">القطة (فاعل) · ترى (فعل) · قلماً (مفعول به)</span>
+                </div>
+              </div>
+              <button type="button" data-speak="The cat sees a pen." aria-label="Listen to The cat sees a pen." class="speak-card inline-flex items-center justify-center w-9 h-9 rounded text-light-primary hover:bg-light-surface-container transition-colors duration-state-change shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">volume_up</span>
+              </button>
+            </article>
+
+            <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md flex items-center justify-between gap-gutter-md">
+              <div class="flex items-center gap-gutter-sm min-w-0">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrC-30bUG4gu8w9MWxNJ3P-z6elo2nTy5H4vCZVY1I8q9GfI6ZPVNWLKeMUohHVQnh979ao_d_RvL2RjTtRCHz6uTyNeJtaBl4HypGGWuqMeRb0N2m1KGVCp1Apr7eMsJaqwaGxb7YxytojNpeyFtgV250TBeJN9WjkN02cKbYJonRXchyGJgWHihIDhQxAnvdtcunULibelEN7Y1g3wqoGVTpcbR9R-SvuxuQRuFZqjRA" alt="The dog chases the sun" class="w-12 h-12 rounded object-cover shrink-0 border border-light-outline-variant" data-stitch-original-src="d50648f82c18f446===../../images/g2_dog.jpg">
+                <div class="flex flex-col gap-gutter-xs min-w-0">
+                  <div class="flex flex-wrap items-center gap-gutter-xs">
+                    <span class="px-gutter-sm py-gutter-xs rounded bg-light-primary text-light-on-primary font-label text-label-md" data-design-text-token="label-md">Maya</span>
+                    <span class="px-gutter-sm py-gutter-xs rounded bg-light-secondary text-light-on-secondary font-label text-label-md" data-design-text-token="label-md">draws</span>
+                    <span class="px-gutter-sm py-gutter-xs rounded bg-light-surface-container text-light-on-surface font-label text-label-md" data-design-text-token="label-md">a sun.</span>
+                  </div>
+                  <span class="font-body text-body-md text-light-on-surface-variant" dir="rtl" data-design-text-token="body-md">مايا (فاعل) · ترسم (فعل) · شمساً (مفعول به)</span>
+                </div>
+              </div>
+              <button type="button" data-speak="Maya draws a sun." aria-label="Listen to Maya draws a sun." class="speak-card inline-flex items-center justify-center w-9 h-9 rounded text-light-primary hover:bg-light-surface-container transition-colors duration-state-change shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">volume_up</span>
+              </button>
+            </article>
+          </div>
+        </div>
+
+        <div class="lg:col-span-5 flex flex-col gap-gutter-md">
+          <div class="flex items-center justify-between">
+            <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Quick Check</h2>
+            <span class="font-label text-label-md text-light-on-surface-variant" dir="rtl" data-design-text-token="label-md">اختبار سريع</span>
+          </div>
+
+          <div class="flex flex-col gap-gutter-md">
+            <article class="quiz-card bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-sm" data-answer="eats">
+              <p class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">10. In &#34;Ali eats an apple&#34;, which word is the Verb (الفعل)?</p>
+              <div class="grid grid-cols-3 gap-gutter-xs">
+                <button type="button" data-choice="Ali" class="quiz-opt px-gutter-sm py-gutter-xs rounded bg-light-surface-container text-light-on-surface font-label text-label-lg hover:bg-light-surface-container-high"><span data-design-text-token="label-lg">Ali</span></button>
+                <button type="button" data-choice="eats" class="quiz-opt px-gutter-sm py-gutter-xs rounded bg-light-surface-container text-light-on-surface font-label text-label-lg hover:bg-light-surface-container-high"><span data-design-text-token="label-lg">eats</span></button>
+                <button type="button" data-choice="apple" class="quiz-opt px-gutter-sm py-gutter-xs rounded bg-light-surface-container text-light-on-surface font-label text-label-lg hover:bg-light-surface-container-high"><span data-design-text-token="label-lg">apple</span></button>
+              </div>
+              <p class="quiz-feedback font-body text-body-md text-light-on-surface-variant hidden" data-design-text-token="body-md"></p>
+            </article>
+
+            <article class="quiz-card bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-sm" data-answer="Maya">
+              <p class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">11. In &#34;Maya reads a book&#34;, who is the Subject (الفاعل)?</p>
+              <div class="grid grid-cols-3 gap-gutter-xs">
+                <button type="button" data-choice="Maya" class="quiz-opt px-gutter-sm py-gutter-xs rounded bg-light-surface-container text-light-on-surface font-label text-label-lg hover:bg-light-surface-container-high"><span data-design-text-token="label-lg">Maya</span></button>
+                <button type="button" data-choice="reads" class="quiz-opt px-gutter-sm py-gutter-xs rounded bg-light-surface-container text-light-on-surface font-label text-label-lg hover:bg-light-surface-container-high"><span data-design-text-token="label-lg">reads</span></button>
+                <button type="button" data-choice="book" class="quiz-opt px-gutter-sm py-gutter-xs rounded bg-light-surface-container text-light-on-surface font-label text-label-lg hover:bg-light-surface-container-high"><span data-design-text-token="label-lg">book</span></button>
+              </div>
+              <p class="quiz-feedback font-body text-body-md text-light-on-surface-variant hidden" data-design-text-token="body-md"></p>
+            </article>
+
+            <article class="quiz-card bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-sm" data-answer="ball">
+              <p class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">12. In &#34;The dog chases the ball&#34;, what is the Object (المفعول به)?</p>
+              <div class="grid grid-cols-3 gap-gutter-xs">
+                <button type="button" data-choice="dog" class="quiz-opt px-gutter-sm py-gutter-xs rounded bg-light-surface-container text-light-on-surface font-label text-label-lg hover:bg-light-surface-container-high"><span data-design-text-token="label-lg">dog</span></button>
+                <button type="button" data-choice="chases" class="quiz-opt px-gutter-sm py-gutter-xs rounded bg-light-surface-container text-light-on-surface font-label text-label-lg hover:bg-light-surface-container-high"><span data-design-text-token="label-lg">chases</span></button>
+                <button type="button" data-choice="ball" class="quiz-opt px-gutter-sm py-gutter-xs rounded bg-light-surface-container text-light-on-surface font-label text-label-lg hover:bg-light-surface-container-high"><span data-design-text-token="label-lg">ball</span></button>
               </div>
               <p class="quiz-feedback font-body text-body-md text-light-on-surface-variant hidden" data-design-text-token="body-md"></p>
             </article>
@@ -622,7 +751,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
       function updateScore() {
         var correctCount = document.querySelectorAll('.quiz-card[data-solved="true"]').length;
-        scoreDisplay.textContent = correctCount + ' / 9';
+        scoreDisplay.textContent = correctCount + ' / 12';
       }
 
       quizCards.forEach(function (card) {
