@@ -185,7 +185,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         <div class="flex items-center gap-gutter-sm">
           <div class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full bg-light-surface-container border border-light-outline-variant">
             <span class="material-symbols-outlined text-[18px] text-light-secondary" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
-            <span class="font-mono text-mono-md text-light-on-surface tabular-nums" id="score-display" data-design-text-token="mono-md">0 / 12</span>
+            <span class="font-mono text-mono-md text-light-on-surface tabular-nums" id="score-display" data-design-text-token="mono-md">0 / 80</span>
           </div>
 
           <!-- COMPONENT: button-secondary -->
@@ -223,6 +223,11 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           <span class="material-symbols-outlined text-[18px]" aria-hidden="true">account_tree</span>
           <span data-design-text-token="label-lg">Unit 4: Subject · Verb · Object</span>
         </button>
+
+        <button data-component-id="chip-filter-unselected" data-component-type="chip" data-component-variant="filter" data-unit-tab="unit-5" aria-pressed="false" type="button" class="unit-tab inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full bg-light-surface-container text-light-on-surface-variant font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-high focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">draw</span>
+          <span data-design-text-token="label-lg">Smart Board · السبورة الذكية</span>
+        </button>
       </nav>
 
       <!-- UNIT 1: FAMILY & SCHOOL -->
@@ -252,7 +257,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
             <!-- Word Card 2 -->
             <article class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md flex items-center justify-between gap-gutter-sm">
               <div class="flex items-center gap-gutter-sm min-w-0">
-                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCpm4wTNjRZD3imav7BMKhtjusf4V6fodGCk76FCLasXmGQ0Yw-I60pGUF9bRC9ewveYVBmJXRlWb34PmfwGFyohCy_7LgfxO-26jieNSMuPpmrgYkS86wUo5UkK6JyK-TYIRfuNujHvqopcTKps0rL3dTyt1gGCJtNED9HHM7wbTH6luVDPVcby8gFy0-EqgE1hxC7JpTmYn19PGnTTtjDpmLBTvphgIFgrlDYP93tHg" alt="Smiling child waving" class="w-12 h-12 rounded object-cover shrink-0 border border-light-outline-variant" data-stitch-original-src="974c1e9f8d8032df===../../images/g2_name.jpg">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBug8dQCvJt3tsPxNdk-JhM9mn3uBv1RQz1hwL48Lx5Z7XNwCBdcc_oDxRfGSy8dMAbsDrbmZtQXi3w873X-H0QGfhZirFAz5oh7t5abiZkUXw7FuwX1VAvjHWIipu1Zi5r-kFTxv-XIqbvwDB_bQEsda7i-zGWItSK5zTgQZNhKs5ScqSaQ5u0oiG--22bNGywGmpOeMRiv_pbs7b_UuX0qalEx8agoFhoGNlsmrLypw" alt="Smiling child waving" class="w-12 h-12 rounded object-cover shrink-0 border border-light-outline-variant" data-stitch-original-src="dedd8637c211c07b===../../images/g2_name.jpg">
                 <div class="flex flex-col gap-gutter-xs min-w-0">
                   <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">What is your name?</span>
                   <span class="font-body text-body-md text-light-on-surface-variant" dir="rtl" data-design-text-token="body-md">ما اسمك؟ (My name is...)</span>
@@ -323,45 +328,19 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
         <!-- Right: Unit 1 Quick Practice -->
         <div class="lg:col-span-5 flex flex-col gap-gutter-md">
-          <div class="flex items-center justify-between">
+          <div class="flex items-center justify-between gap-gutter-sm">
             <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Quick Check</h2>
-            <span class="font-label text-label-md text-light-on-surface-variant" dir="rtl" data-design-text-token="label-md">اختبار سريع</span>
+            <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums unit-score" data-unit="unit-1" data-design-text-token="mono-sm">0 / 20</span>
           </div>
 
-          <div class="flex flex-col gap-gutter-md">
-            <!-- Q1 -->
-            <article class="quiz-card bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-sm" data-answer="name">
-              <p class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">1. &#34;What is your ___?&#34; — &#34;My name is Maya.&#34;</p>
-              <div class="grid grid-cols-3 gap-gutter-xs">
-                <button type="button" data-choice="age" class="quiz-opt px-gutter-sm py-gutter-xs rounded bg-light-surface-container text-light-on-surface font-label text-label-lg hover:bg-light-surface-container-high"><span data-design-text-token="label-lg">age</span></button>
-                <button type="button" data-choice="name" class="quiz-opt px-gutter-sm py-gutter-xs rounded bg-light-surface-container text-light-on-surface font-label text-label-lg hover:bg-light-surface-container-high"><span data-design-text-token="label-lg">name</span></button>
-                <button type="button" data-choice="book" class="quiz-opt px-gutter-sm py-gutter-xs rounded bg-light-surface-container text-light-on-surface font-label text-label-lg hover:bg-light-surface-container-high"><span data-design-text-token="label-lg">book</span></button>
-              </div>
-              <p class="quiz-feedback font-body text-body-md text-light-on-surface-variant hidden" data-design-text-token="body-md"></p>
-            </article>
-
-            <!-- Q2 -->
-            <article class="quiz-card bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-sm" data-answer="ruler">
-              <p class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">2. Which one do we use to draw a straight line?</p>
-              <div class="grid grid-cols-3 gap-gutter-xs">
-                <button type="button" data-choice="chair" class="quiz-opt px-gutter-sm py-gutter-xs rounded bg-light-surface-container text-light-on-surface font-label text-label-lg hover:bg-light-surface-container-high"><span data-design-text-token="label-lg">chair</span></button>
-                <button type="button" data-choice="bag" class="quiz-opt px-gutter-sm py-gutter-xs rounded bg-light-surface-container text-light-on-surface font-label text-label-lg hover:bg-light-surface-container-high"><span data-design-text-token="label-lg">bag</span></button>
-                <button type="button" data-choice="ruler" class="quiz-opt px-gutter-sm py-gutter-xs rounded bg-light-surface-container text-light-on-surface font-label text-label-lg hover:bg-light-surface-container-high"><span data-design-text-token="label-lg">ruler</span></button>
-              </div>
-              <p class="quiz-feedback font-body text-body-md text-light-on-surface-variant hidden" data-design-text-token="body-md"></p>
-            </article>
-
-            <!-- Q3 -->
-            <article class="quiz-card bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-sm" data-answer="sister">
-              <p class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">3. My mother&#39;s daughter is my ___.</p>
-              <div class="grid grid-cols-3 gap-gutter-xs">
-                <button type="button" data-choice="brother" class="quiz-opt px-gutter-sm py-gutter-xs rounded bg-light-surface-container text-light-on-surface font-label text-label-lg hover:bg-light-surface-container-high"><span data-design-text-token="label-lg">brother</span></button>
-                <button type="button" data-choice="sister" class="quiz-opt px-gutter-sm py-gutter-xs rounded bg-light-surface-container text-light-on-surface font-label text-label-lg hover:bg-light-surface-container-high"><span data-design-text-token="label-lg">sister</span></button>
-                <button type="button" data-choice="father" class="quiz-opt px-gutter-sm py-gutter-xs rounded bg-light-surface-container text-light-on-surface font-label text-label-lg hover:bg-light-surface-container-high"><span data-design-text-token="label-lg">father</span></button>
-              </div>
-              <p class="quiz-feedback font-body text-body-md text-light-on-surface-variant hidden" data-design-text-token="body-md"></p>
-            </article>
+          <div class="flex items-center gap-gutter-xs" role="group" aria-label="Unit 1 question pages">
+            <button type="button" data-unit="unit-1" data-page="0" class="quiz-page-btn px-gutter-sm py-gutter-xs rounded-full bg-light-primary text-light-on-primary font-label text-label-md"><span data-design-text-token="label-md">1–5</span></button>
+            <button type="button" data-unit="unit-1" data-page="1" class="quiz-page-btn px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container text-light-on-surface-variant font-label text-label-md hover:bg-light-surface-container-high"><span data-design-text-token="label-md">6–10</span></button>
+            <button type="button" data-unit="unit-1" data-page="2" class="quiz-page-btn px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container text-light-on-surface-variant font-label text-label-md hover:bg-light-surface-container-high"><span data-design-text-token="label-md">11–15</span></button>
+            <button type="button" data-unit="unit-1" data-page="3" class="quiz-page-btn px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container text-light-on-surface-variant font-label text-label-md hover:bg-light-surface-container-high"><span data-design-text-token="label-md">16–20</span></button>
           </div>
+
+          <div class="quiz-list flex flex-col gap-gutter-md" data-unit="unit-1"></div>
         </div>
       </section>
 
@@ -389,7 +368,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
             <article class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md flex items-center justify-between gap-gutter-sm">
               <div class="flex items-center gap-gutter-sm min-w-0">
-                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDR_iUkIl1871CB3IUjZYnEqk8GCRtKw-rbOsVtEYw-w0jNKagjdIRYCK4rVAIi6dv9BQMHhQIKv2vILcpl7-PX7h0jXh526YKpzlD3WhtIDj0IHr0tNv_ox0fIX4nw9jyMqFvBVEgb-TIp6onTXD7nXpj3F3ASgLWwfsJCLU8HKeiRYeUSsfIMcPdCVk-wAXoZZ6VKgJFFn3D-9-Qes3ESkZd8Ir9jEeQBESa-cPv3s5c1DKY" alt="Number blocks" class="w-12 h-12 rounded object-cover shrink-0 border border-light-outline-variant" data-stitch-original-src="f019710643e4eed5===../../images/g2_numbers.jpg">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBa-j1BkZEePciZsW29VobNRZhePJe0H1VFVIlz1uGUmiWCij_AdQ-4-1650Z4W2tWkd_kjFmWF4zLg8fP3lQBf1wFtqpPKTy-zzxp7VyvxSimzmA2e3SGs3aXIAixIKqluK3JX7gpYEnzLghs36qBPwRcYQAxYh9QKk1zSDHfh5KfpxjDoJAHug98zkr1YCHMA-lWNGBXHxSpLxV0NxTvzZAqrzKmQjTO7RLizYj5N-KOWfbg" alt="Number blocks" class="w-12 h-12 rounded object-cover shrink-0 border border-light-outline-variant" data-stitch-original-src="9107e58f0e5c695b===../../images/g2_numbers.jpg">
                 <div class="flex flex-col gap-gutter-xs min-w-0">
                   <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Numbers 1 to 20</span>
                   <span class="font-body text-body-md text-light-on-surface-variant" dir="rtl" data-design-text-token="body-md">الأرقام من 1 إلى 20 (ten, fifteen, twenty)</span>
@@ -402,7 +381,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
             <article class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md flex items-center justify-between gap-gutter-sm">
               <div class="flex items-center gap-gutter-sm min-w-0">
-                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBA_2mHmISLBl0QRdxBHnuUVRgTsXvJJk35tp6w0VXjdjx6sVa5fUma1dFiHPwG7WtMSwAU8K4J372EzITI17cvGnDdN0mLybCFtt9MwPi-JdXRoygle8wGBCo_lvWiwqZ4WQl7vodCkv3XI5cDvekMrYfIO1YuBXF5xTLw1YL1kx7UR3AlIZDeJJZtKxUeA33PTfOjlq0xjJHRX7uldtRv_to0qvJifGOndkUBbr57mg" alt="Child face showing eyes, ears, and nose" class="w-12 h-12 rounded object-cover shrink-0 border border-light-outline-variant" data-stitch-original-src="0e82751ba963722f===../../images/g2_face.jpg">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDdv31eTp_VnW-RjvAAyfrgjPsjtmnu7_oLo61VLEzFhy4oITz2HVyo9wLkJOonku7pSuhCyh1fx_xT2481eJnCN9AsOLn-2ldZRo_7wooMzAK2iazO8DiH4Xp2zyPNNBZLpQ82yzivfRvbCSzD5WQVWlm5nVhR4XUxz2BDxnIEJc3gMPJF7Guzr7UJZdF9PsGJ4yuLt3ckA1PWmhgocbo_WSbd9wqVG32owRc7wN_CMQ" alt="Child face showing eyes, ears, and nose" class="w-12 h-12 rounded object-cover shrink-0 border border-light-outline-variant" data-stitch-original-src="9d4432a4896751d9===../../images/g2_face.jpg">
                 <div class="flex flex-col gap-gutter-xs min-w-0">
                   <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Head · Eyes · Ears · Nose</span>
                   <span class="font-body text-body-md text-light-on-surface-variant" dir="rtl" data-design-text-token="body-md">رأس · عيون · أذنان · أنف</span>
@@ -415,7 +394,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
             <article class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md flex items-center justify-between gap-gutter-sm">
               <div class="flex items-center gap-gutter-sm min-w-0">
-                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCrP-uL0rz3RWmlPyn4wCLcd_4KxmrbMBWOZ8s1WgI1WCkWxPhRzBq4cH1crueZpRaU4aSrw6XgObYK4hNWup_pTKuwN_8nEQytA1Zs7zD4Bg2VmPVdFgvWTRFLV1I2UXZMyjR4Bcp3ozkAL3NA8sehYcQY88sBbIDwRVN00g-mi1DLRXe0UEHtX46KRWNZEiCNDfs2InKRoLw0rPrpJPS5_NgmnxrGxfEW3QZh9TAGxII" alt="Two open hands" class="w-12 h-12 rounded object-cover shrink-0 border border-light-outline-variant" data-stitch-original-src="4d8be0909099e948===../../images/g2_hands.jpg">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrC1aj_bju0HGccfv3gFuVx9DBqfMUiwAkY75WE_PiUjR-Y6eXI66o3ELxSACxyShqpk4Y909rPis1gYdZkLyCGB_HQ0lylbH3IKufN6I6WP72OfSV1oiiEfo_IVvZD-ym9H9ajNOmGTTQa3AqIVk3tBaCtZtN6eTW-T6mw2dJD1WHrrrI-Fj3aGgQrzWDkHbREi6nEsyX7vo_xwe1SjDG5_xllGBbPYDtcGlzwDgaqjXzU" alt="Two open hands" class="w-12 h-12 rounded object-cover shrink-0 border border-light-outline-variant" data-stitch-original-src="ed6650e147bb57f5===../../images/g2_hands.jpg">
                 <div class="flex flex-col gap-gutter-xs min-w-0">
                   <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">I have two hands.</span>
                   <span class="font-body text-body-md text-light-on-surface-variant" dir="rtl" data-design-text-token="body-md">لديّ يدان وعشرة أصابع</span>
@@ -429,42 +408,19 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         </div>
 
         <div class="lg:col-span-5 flex flex-col gap-gutter-md">
-          <div class="flex items-center justify-between">
+          <div class="flex items-center justify-between gap-gutter-sm">
             <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Quick Check</h2>
-            <span class="font-label text-label-md text-light-on-surface-variant" dir="rtl" data-design-text-token="label-md">اختبار سريع</span>
+            <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums unit-score" data-unit="unit-2" data-design-text-token="mono-sm">0 / 20</span>
           </div>
 
-          <div class="flex flex-col gap-gutter-md">
-            <article class="quiz-card bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-sm" data-answer="eyes">
-              <p class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">4. I see with my ___.</p>
-              <div class="grid grid-cols-3 gap-gutter-xs">
-                <button type="button" data-choice="ears" class="quiz-opt px-gutter-sm py-gutter-xs rounded bg-light-surface-container text-light-on-surface font-label text-label-lg hover:bg-light-surface-container-high"><span data-design-text-token="label-lg">ears</span></button>
-                <button type="button" data-choice="eyes" class="quiz-opt px-gutter-sm py-gutter-xs rounded bg-light-surface-container text-light-on-surface font-label text-label-lg hover:bg-light-surface-container-high"><span data-design-text-token="label-lg">eyes</span></button>
-                <button type="button" data-choice="nose" class="quiz-opt px-gutter-sm py-gutter-xs rounded bg-light-surface-container text-light-on-surface font-label text-label-lg hover:bg-light-surface-container-high"><span data-design-text-token="label-lg">nose</span></button>
-              </div>
-              <p class="quiz-feedback font-body text-body-md text-light-on-surface-variant hidden" data-design-text-token="body-md"></p>
-            </article>
-
-            <article class="quiz-card bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-sm" data-answer="green">
-              <p class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">5. The cedar tree on the flag is ___.</p>
-              <div class="grid grid-cols-3 gap-gutter-xs">
-                <button type="button" data-choice="green" class="quiz-opt px-gutter-sm py-gutter-xs rounded bg-light-surface-container text-light-on-surface font-label text-label-lg hover:bg-light-surface-container-high"><span data-design-text-token="label-lg">green</span></button>
-                <button type="button" data-choice="yellow" class="quiz-opt px-gutter-sm py-gutter-xs rounded bg-light-surface-container text-light-on-surface font-label text-label-lg hover:bg-light-surface-container-high"><span data-design-text-token="label-lg">yellow</span></button>
-                <button type="button" data-choice="blue" class="quiz-opt px-gutter-sm py-gutter-xs rounded bg-light-surface-container text-light-on-surface font-label text-label-lg hover:bg-light-surface-container-high"><span data-design-text-token="label-lg">blue</span></button>
-              </div>
-              <p class="quiz-feedback font-body text-body-md text-light-on-surface-variant hidden" data-design-text-token="body-md"></p>
-            </article>
-
-            <article class="quiz-card bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-sm" data-answer="twelve">
-              <p class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">6. Ten + two = ___</p>
-              <div class="grid grid-cols-3 gap-gutter-xs">
-                <button type="button" data-choice="eleven" class="quiz-opt px-gutter-sm py-gutter-xs rounded bg-light-surface-container text-light-on-surface font-label text-label-lg hover:bg-light-surface-container-high"><span data-design-text-token="label-lg">eleven</span></button>
-                <button type="button" data-choice="twelve" class="quiz-opt px-gutter-sm py-gutter-xs rounded bg-light-surface-container text-light-on-surface font-label text-label-lg hover:bg-light-surface-container-high"><span data-design-text-token="label-lg">twelve</span></button>
-                <button type="button" data-choice="twenty" class="quiz-opt px-gutter-sm py-gutter-xs rounded bg-light-surface-container text-light-on-surface font-label text-label-lg hover:bg-light-surface-container-high"><span data-design-text-token="label-lg">twenty</span></button>
-              </div>
-              <p class="quiz-feedback font-body text-body-md text-light-on-surface-variant hidden" data-design-text-token="body-md"></p>
-            </article>
+          <div class="flex items-center gap-gutter-xs" role="group" aria-label="Unit 2 question pages">
+            <button type="button" data-unit="unit-2" data-page="0" class="quiz-page-btn px-gutter-sm py-gutter-xs rounded-full bg-light-primary text-light-on-primary font-label text-label-md"><span data-design-text-token="label-md">1–5</span></button>
+            <button type="button" data-unit="unit-2" data-page="1" class="quiz-page-btn px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container text-light-on-surface-variant font-label text-label-md hover:bg-light-surface-container-high"><span data-design-text-token="label-md">6–10</span></button>
+            <button type="button" data-unit="unit-2" data-page="2" class="quiz-page-btn px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container text-light-on-surface-variant font-label text-label-md hover:bg-light-surface-container-high"><span data-design-text-token="label-md">11–15</span></button>
+            <button type="button" data-unit="unit-2" data-page="3" class="quiz-page-btn px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container text-light-on-surface-variant font-label text-label-md hover:bg-light-surface-container-high"><span data-design-text-token="label-md">16–20</span></button>
           </div>
+
+          <div class="quiz-list flex flex-col gap-gutter-md" data-unit="unit-2"></div>
         </div>
       </section>
 
@@ -486,7 +442,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
                 <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">cat</span>
               </div>
               <div role="button" tabindex="0" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" data-speak="e, pen" class="speak-card cursor-pointer p-gutter-sm rounded bg-light-surface-container-low border border-light-outline-variant flex flex-col items-center gap-gutter-xs hover:bg-light-surface-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
-                <img src="https://lh3.googleusercontent.com/aida/ALJJyrChSf4w-Wb1XBmhACgvCVgsBNXCgcJIGO8d3PSf4vc80DMg1jU1dYLFnUUYf_XcwTARpO_AaWicDcUM9tGQfuFWjsNAu0tzaqK7niLzN6m-02Wwb8K2dW9eWuCl5uocPysrSjx0Z0pz-TSQl-vEeaQ9rpVNMtcWA4tld2JuIP6kAVaP9K4Fnn9CQaQd1xepfrU_cfE0d9XuNzadl34TSlVr8EGaYrwoqqjdhxkns-9kPA" alt="Pen" class="w-14 h-14 rounded object-cover border border-light-outline-variant" data-stitch-original-src="2800b52fd04f6e79===../../images/g2_pen.jpg">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCKimYDfwF3c9nrKPxLP_GGQKHP7o7uvqQsz-b64xYzIkPqZhG_EqHFnwygw17y1Zcoe-XOWl_oG6ZJXbGCB_NtzRI8PRSmf02u6gUXhwj9it2HCjJ4hcFoCiYKIBExMLnb3mcp9gJKgLC0GUxDFTKYrxBLKSIWjhPTKiqdlCZbyIBJbd0lgjQ3ktmbIgad-GB02h-OcAuyYjtQepkY9YBF20V-YdgRy1dFWy0WJHZksA" alt="Pen" class="w-14 h-14 rounded object-cover border border-light-outline-variant" data-stitch-original-src="fe1b5039b7e19956===../../images/g2_pen.jpg">
                 <span class="font-mono text-mono-md text-light-secondary" data-design-text-token="mono-md">e</span>
                 <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">pen</span>
               </div>
@@ -496,7 +452,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
                 <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">sit</span>
               </div>
               <div role="button" tabindex="0" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" data-speak="o, dog" class="speak-card cursor-pointer p-gutter-sm rounded bg-light-surface-container-low border border-light-outline-variant flex flex-col items-center gap-gutter-xs hover:bg-light-surface-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
-                <img src="https://lh3.googleusercontent.com/aida/ALJJyrC-30bUG4gu8w9MWxNJ3P-z6elo2nTy5H4vCZVY1I8q9GfI6ZPVNWLKeMUohHVQnh979ao_d_RvL2RjTtRCHz6uTyNeJtaBl4HypGGWuqMeRb0N2m1KGVCp1Apr7eMsJaqwaGxb7YxytojNpeyFtgV250TBeJN9WjkN02cKbYJonRXchyGJgWHihIDhQxAnvdtcunULibelEN7Y1g3wqoGVTpcbR9R-SvuxuQRuFZqjRA" alt="Dog" class="w-14 h-14 rounded object-cover border border-light-outline-variant" data-stitch-original-src="d50648f82c18f446===../../images/g2_dog.jpg">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCpcRCbWStSXN613Utr8d4d5ZvFWIhl6_tiulaXEgXEKeMlfRjsTc-9CHNY8mMc4WdHVhkmPspZYl2jyQOkCPehyXIayfRmBVkhx2acVIYzd5bujdLFtMaI0SbB1FIyhRDz96oPoQRdpJImk9MpD4NsRv2C2rfX5EevqLaKGa5AJbsBaLXzDCFwUJVkibGplZ5vduJebnh-R_8BDbxng08SXDPsDUyKjMlkRcGo-Cfivw" alt="Dog" class="w-14 h-14 rounded object-cover border border-light-outline-variant" data-stitch-original-src="fd04ca97ab091d79===../../images/g2_dog.jpg">
                 <span class="font-mono text-mono-md text-light-secondary" data-design-text-token="mono-md">o</span>
                 <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">dog</span>
               </div>
@@ -525,40 +481,19 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         </div>
 
         <div class="lg:col-span-5 flex flex-col gap-gutter-md">
-          <div class="flex items-center justify-between">
+          <div class="flex items-center justify-between gap-gutter-sm">
             <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Quick Check</h2>
-            <span class="font-label text-label-md text-light-on-surface-variant" dir="rtl" data-design-text-token="label-md">اختبار سريع</span>
+            <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums unit-score" data-unit="unit-3" data-design-text-token="mono-sm">0 / 20</span>
           </div>
 
-          <div class="flex flex-col gap-gutter-md">
-            <article class="quiz-card bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-sm" data-answer="an">
-              <p class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">7. I eat ___ apple every morning.</p>
-              <div class="grid grid-cols-2 gap-gutter-xs">
-                <button type="button" data-choice="a" class="quiz-opt px-gutter-sm py-gutter-xs rounded bg-light-surface-container text-light-on-surface font-label text-label-lg hover:bg-light-surface-container-high"><span data-design-text-token="label-lg">a</span></button>
-                <button type="button" data-choice="an" class="quiz-opt px-gutter-sm py-gutter-xs rounded bg-light-surface-container text-light-on-surface font-label text-label-lg hover:bg-light-surface-container-high"><span data-design-text-token="label-lg">an</span></button>
-              </div>
-              <p class="quiz-feedback font-body text-body-md text-light-on-surface-variant hidden" data-design-text-token="body-md"></p>
-            </article>
-
-            <article class="quiz-card bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-sm" data-answer="am">
-              <p class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">8. I ___ seven years old.</p>
-              <div class="grid grid-cols-3 gap-gutter-xs">
-                <button type="button" data-choice="am" class="quiz-opt px-gutter-sm py-gutter-xs rounded bg-light-surface-container text-light-on-surface font-label text-label-lg hover:bg-light-surface-container-high"><span data-design-text-token="label-lg">am</span></button>
-                <button type="button" data-choice="is" class="quiz-opt px-gutter-sm py-gutter-xs rounded bg-light-surface-container text-light-on-surface font-label text-label-lg hover:bg-light-surface-container-high"><span data-design-text-token="label-lg">is</span></button>
-                <button type="button" data-choice="are" class="quiz-opt px-gutter-sm py-gutter-xs rounded bg-light-surface-container text-light-on-surface font-label text-label-lg hover:bg-light-surface-container-high"><span data-design-text-token="label-lg">are</span></button>
-              </div>
-              <p class="quiz-feedback font-body text-body-md text-light-on-surface-variant hidden" data-design-text-token="body-md"></p>
-            </article>
-
-            <article class="quiz-card bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-sm" data-answer="books">
-              <p class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">9. One book, three ___.</p>
-              <div class="grid grid-cols-2 gap-gutter-xs">
-                <button type="button" data-choice="book" class="quiz-opt px-gutter-sm py-gutter-xs rounded bg-light-surface-container text-light-on-surface font-label text-label-lg hover:bg-light-surface-container-high"><span data-design-text-token="label-lg">book</span></button>
-                <button type="button" data-choice="books" class="quiz-opt px-gutter-sm py-gutter-xs rounded bg-light-surface-container text-light-on-surface font-label text-label-lg hover:bg-light-surface-container-high"><span data-design-text-token="label-lg">books</span></button>
-              </div>
-              <p class="quiz-feedback font-body text-body-md text-light-on-surface-variant hidden" data-design-text-token="body-md"></p>
-            </article>
+          <div class="flex items-center gap-gutter-xs" role="group" aria-label="Unit 3 question pages">
+            <button type="button" data-unit="unit-3" data-page="0" class="quiz-page-btn px-gutter-sm py-gutter-xs rounded-full bg-light-primary text-light-on-primary font-label text-label-md"><span data-design-text-token="label-md">1–5</span></button>
+            <button type="button" data-unit="unit-3" data-page="1" class="quiz-page-btn px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container text-light-on-surface-variant font-label text-label-md hover:bg-light-surface-container-high"><span data-design-text-token="label-md">6–10</span></button>
+            <button type="button" data-unit="unit-3" data-page="2" class="quiz-page-btn px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container text-light-on-surface-variant font-label text-label-md hover:bg-light-surface-container-high"><span data-design-text-token="label-md">11–15</span></button>
+            <button type="button" data-unit="unit-3" data-page="3" class="quiz-page-btn px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container text-light-on-surface-variant font-label text-label-md hover:bg-light-surface-container-high"><span data-design-text-token="label-md">16–20</span></button>
           </div>
+
+          <div class="quiz-list flex flex-col gap-gutter-md" data-unit="unit-3"></div>
         </div>
       </section>
 
@@ -629,7 +564,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
             <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md flex items-center justify-between gap-gutter-md">
               <div class="flex items-center gap-gutter-sm min-w-0">
-                <img src="https://lh3.googleusercontent.com/aida/ALJJyrC-30bUG4gu8w9MWxNJ3P-z6elo2nTy5H4vCZVY1I8q9GfI6ZPVNWLKeMUohHVQnh979ao_d_RvL2RjTtRCHz6uTyNeJtaBl4HypGGWuqMeRb0N2m1KGVCp1Apr7eMsJaqwaGxb7YxytojNpeyFtgV250TBeJN9WjkN02cKbYJonRXchyGJgWHihIDhQxAnvdtcunULibelEN7Y1g3wqoGVTpcbR9R-SvuxuQRuFZqjRA" alt="The dog chases the sun" class="w-12 h-12 rounded object-cover shrink-0 border border-light-outline-variant" data-stitch-original-src="d50648f82c18f446===../../images/g2_dog.jpg">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCpcRCbWStSXN613Utr8d4d5ZvFWIhl6_tiulaXEgXEKeMlfRjsTc-9CHNY8mMc4WdHVhkmPspZYl2jyQOkCPehyXIayfRmBVkhx2acVIYzd5bujdLFtMaI0SbB1FIyhRDz96oPoQRdpJImk9MpD4NsRv2C2rfX5EevqLaKGa5AJbsBaLXzDCFwUJVkibGplZ5vduJebnh-R_8BDbxng08SXDPsDUyKjMlkRcGo-Cfivw" alt="The dog chases the sun" class="w-12 h-12 rounded object-cover shrink-0 border border-light-outline-variant" data-stitch-original-src="fd04ca97ab091d79===../../images/g2_dog.jpg">
                 <div class="flex flex-col gap-gutter-xs min-w-0">
                   <div class="flex flex-wrap items-center gap-gutter-xs">
                     <span class="px-gutter-sm py-gutter-xs rounded bg-light-primary text-light-on-primary font-label text-label-md" data-design-text-token="label-md">Maya</span>
@@ -647,42 +582,117 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         </div>
 
         <div class="lg:col-span-5 flex flex-col gap-gutter-md">
-          <div class="flex items-center justify-between">
+          <div class="flex items-center justify-between gap-gutter-sm">
             <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Quick Check</h2>
-            <span class="font-label text-label-md text-light-on-surface-variant" dir="rtl" data-design-text-token="label-md">اختبار سريع</span>
+            <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums unit-score" data-unit="unit-4" data-design-text-token="mono-sm">0 / 20</span>
           </div>
 
-          <div class="flex flex-col gap-gutter-md">
-            <article class="quiz-card bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-sm" data-answer="eats">
-              <p class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">10. In &#34;Ali eats an apple&#34;, which word is the Verb (الفعل)?</p>
-              <div class="grid grid-cols-3 gap-gutter-xs">
-                <button type="button" data-choice="Ali" class="quiz-opt px-gutter-sm py-gutter-xs rounded bg-light-surface-container text-light-on-surface font-label text-label-lg hover:bg-light-surface-container-high"><span data-design-text-token="label-lg">Ali</span></button>
-                <button type="button" data-choice="eats" class="quiz-opt px-gutter-sm py-gutter-xs rounded bg-light-surface-container text-light-on-surface font-label text-label-lg hover:bg-light-surface-container-high"><span data-design-text-token="label-lg">eats</span></button>
-                <button type="button" data-choice="apple" class="quiz-opt px-gutter-sm py-gutter-xs rounded bg-light-surface-container text-light-on-surface font-label text-label-lg hover:bg-light-surface-container-high"><span data-design-text-token="label-lg">apple</span></button>
-              </div>
-              <p class="quiz-feedback font-body text-body-md text-light-on-surface-variant hidden" data-design-text-token="body-md"></p>
-            </article>
-
-            <article class="quiz-card bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-sm" data-answer="Maya">
-              <p class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">11. In &#34;Maya reads a book&#34;, who is the Subject (الفاعل)?</p>
-              <div class="grid grid-cols-3 gap-gutter-xs">
-                <button type="button" data-choice="Maya" class="quiz-opt px-gutter-sm py-gutter-xs rounded bg-light-surface-container text-light-on-surface font-label text-label-lg hover:bg-light-surface-container-high"><span data-design-text-token="label-lg">Maya</span></button>
-                <button type="button" data-choice="reads" class="quiz-opt px-gutter-sm py-gutter-xs rounded bg-light-surface-container text-light-on-surface font-label text-label-lg hover:bg-light-surface-container-high"><span data-design-text-token="label-lg">reads</span></button>
-                <button type="button" data-choice="book" class="quiz-opt px-gutter-sm py-gutter-xs rounded bg-light-surface-container text-light-on-surface font-label text-label-lg hover:bg-light-surface-container-high"><span data-design-text-token="label-lg">book</span></button>
-              </div>
-              <p class="quiz-feedback font-body text-body-md text-light-on-surface-variant hidden" data-design-text-token="body-md"></p>
-            </article>
-
-            <article class="quiz-card bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-sm" data-answer="ball">
-              <p class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">12. In &#34;The dog chases the ball&#34;, what is the Object (المفعول به)?</p>
-              <div class="grid grid-cols-3 gap-gutter-xs">
-                <button type="button" data-choice="dog" class="quiz-opt px-gutter-sm py-gutter-xs rounded bg-light-surface-container text-light-on-surface font-label text-label-lg hover:bg-light-surface-container-high"><span data-design-text-token="label-lg">dog</span></button>
-                <button type="button" data-choice="chases" class="quiz-opt px-gutter-sm py-gutter-xs rounded bg-light-surface-container text-light-on-surface font-label text-label-lg hover:bg-light-surface-container-high"><span data-design-text-token="label-lg">chases</span></button>
-                <button type="button" data-choice="ball" class="quiz-opt px-gutter-sm py-gutter-xs rounded bg-light-surface-container text-light-on-surface font-label text-label-lg hover:bg-light-surface-container-high"><span data-design-text-token="label-lg">ball</span></button>
-              </div>
-              <p class="quiz-feedback font-body text-body-md text-light-on-surface-variant hidden" data-design-text-token="body-md"></p>
-            </article>
+          <div class="flex items-center gap-gutter-xs" role="group" aria-label="Unit 4 question pages">
+            <button type="button" data-unit="unit-4" data-page="0" class="quiz-page-btn px-gutter-sm py-gutter-xs rounded-full bg-light-primary text-light-on-primary font-label text-label-md"><span data-design-text-token="label-md">1–5</span></button>
+            <button type="button" data-unit="unit-4" data-page="1" class="quiz-page-btn px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container text-light-on-surface-variant font-label text-label-md hover:bg-light-surface-container-high"><span data-design-text-token="label-md">6–10</span></button>
+            <button type="button" data-unit="unit-4" data-page="2" class="quiz-page-btn px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container text-light-on-surface-variant font-label text-label-md hover:bg-light-surface-container-high"><span data-design-text-token="label-md">11–15</span></button>
+            <button type="button" data-unit="unit-4" data-page="3" class="quiz-page-btn px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container text-light-on-surface-variant font-label text-label-md hover:bg-light-surface-container-high"><span data-design-text-token="label-md">16–20</span></button>
           </div>
+
+          <div class="quiz-list flex flex-col gap-gutter-md" data-unit="unit-4"></div>
+        </div>
+      </section>
+
+      <!-- UNIT 5: SMART WHITEBOARD -->
+      <section id="unit-5" class="unit-panel hidden grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+        <!-- Left: Handwriting Canvas & Sentence Selector -->
+        <div class="lg:col-span-7 flex flex-col gap-gutter-md">
+          <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+            <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Smart Writing Board</h2>
+            <span class="font-label text-label-md text-light-on-surface-variant" dir="rtl" data-design-text-token="label-md">اكتب الجملة بيدك ثم اضغط للمراجعة</span>
+          </div>
+
+          <!-- Sentence Prompt Bar -->
+          <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md flex flex-wrap items-center justify-between gap-gutter-sm">
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Target sentence</span>
+              <span class="font-title text-title-lg text-light-primary" id="board-target-sentence" data-design-text-token="title-lg">Ali reads a book.</span>
+            </div>
+
+            <div class="flex flex-wrap items-center gap-gutter-xs">
+              <select id="board-sentence-select" aria-label="Choose a sentence to practice" class="rounded bg-light-surface-container-low border border-light-outline-variant px-gutter-sm py-gutter-xs font-body text-body-md text-light-on-surface focus:ring-light-primary focus:border-light-primary">
+                <option value="Ali reads a book.">Ali reads a book.</option>
+                <option value="I am seven years old.">I am seven years old.</option>
+                <option value="The cat drinks milk.">The cat drinks milk.</option>
+                <option value="I have a red pen.">I have a red pen.</option>
+                <option value="Maya draws a sun.">Maya draws a sun.</option>
+              </select>
+
+              <button type="button" id="board-listen-btn" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded bg-light-primary text-light-on-primary font-label text-label-md hover:bg-light-primary-container">
+                <span class="material-symbols-outlined text-[16px]" aria-hidden="true">volume_up</span>
+                <span data-design-text-token="label-md">Listen</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Whiteboard Canvas Card -->
+          <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-sm">
+            <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+              <div class="flex items-center gap-gutter-xs">
+                <button type="button" id="board-trace-btn" aria-pressed="true" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded bg-light-primary text-light-on-primary font-label text-label-md">
+                  <span class="material-symbols-outlined text-[16px]" aria-hidden="true">visibility</span>
+                  <span data-design-text-token="label-md">Trace guide</span>
+                </button>
+                <button type="button" data-ink="#003634" class="board-ink-btn px-gutter-sm py-gutter-xs rounded bg-light-surface-container text-light-on-surface font-label text-label-md border border-light-primary"><span data-design-text-token="label-md">Pine ink</span></button>
+                <button type="button" data-ink="#994626" class="board-ink-btn px-gutter-sm py-gutter-xs rounded bg-light-surface-container text-light-on-surface font-label text-label-md"><span data-design-text-token="label-md">Terracotta</span></button>
+              </div>
+
+              <div class="flex items-center gap-gutter-xs">
+                <button type="button" id="board-undo-btn" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded bg-light-surface-container text-light-on-surface font-label text-label-md hover:bg-light-surface-container-high">
+                  <span class="material-symbols-outlined text-[16px]" aria-hidden="true">undo</span>
+                  <span data-design-text-token="label-md">Undo</span>
+                </button>
+                <button type="button" id="board-clear-btn" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded bg-light-surface-container text-light-on-surface font-label text-label-md hover:bg-light-surface-container-high">
+                  <span class="material-symbols-outlined text-[16px]" aria-hidden="true">delete_sweep</span>
+                  <span data-design-text-token="label-md">Clear</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="relative w-full rounded border border-light-outline-variant bg-light-surface-container-low overflow-hidden">
+              <canvas id="smart-board-canvas" width="680" height="240" class="w-full h-60 block touch-none cursor-crosshair"></canvas>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Smart Written & Voice Review -->
+        <div class="lg:col-span-5 flex flex-col gap-gutter-md">
+          <div class="flex items-center justify-between gap-gutter-sm">
+            <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Smart Review</h2>
+            <span class="font-label text-label-md text-light-on-surface-variant" dir="rtl" data-design-text-token="label-md">مراجعة وتصحيح ذكي</span>
+          </div>
+
+          <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <label for="board-typed-input" class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Type what you wrote to check spelling &amp; grammar</label>
+              <p class="font-body text-body-md text-light-on-surface-variant" dir="rtl" data-design-text-token="body-md">اكتب الجملة هنا للتدقيق الإملائي والنطق الصوتي، وقارن خطك على السبورة</p>
+              <input id="board-typed-input" type="text" placeholder="e.g. Ali reads a book." class="w-full rounded bg-light-surface-container-low border border-light-outline-variant px-gutter-md py-gutter-sm font-body text-body-lg text-light-on-surface focus:ring-light-primary focus:border-light-primary">
+            </div>
+
+            <div class="flex flex-wrap items-center gap-gutter-sm">
+              <!-- COMPONENT: button-with-icon -->
+              <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" id="board-check-btn" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-sm rounded bg-light-primary text-light-on-primary font-label text-label-lg transition-colors duration-state-change hover:bg-light-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">fact_check</span>
+                <span data-design-text-token="label-lg">Check &amp; Speak</span>
+              </button>
+
+              <button type="button" id="board-compare-btn" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-sm rounded bg-light-surface-container text-light-on-surface font-label text-label-lg hover:bg-light-surface-container-high">
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">compare</span>
+                <span data-design-text-token="label-lg">Compare handwriting</span>
+              </button>
+            </div>
+
+            <div id="board-review-result" class="hidden rounded bg-light-surface-container-low border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-sm">
+              <div id="board-word-diff" class="flex flex-wrap items-center gap-gutter-xs"></div>
+              <p id="board-review-msg" class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md"></p>
+              <p id="board-handwriting-msg" class="font-body text-body-md text-light-on-surface-variant" dir="rtl" data-design-text-token="body-md"></p>
+            </div>
+          </article>
         </div>
       </section>
 
@@ -744,61 +754,453 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         });
       });
 
-      // Interactive quiz logic
+      // 80-question Curriculum Quiz Bank (20 per unit)
+      var QUIZ_BANK = {
+        'unit-1': [
+          { q: '"What is your ___?" — "My name is Ali."', opts: ['age', 'name', 'book'], ans: 'name' },
+          { q: 'Which one do we use to draw a straight line?', opts: ['chair', 'bag', 'ruler'], ans: 'ruler' },
+          { q: 'My mother\'s daughter is my ___.', opts: ['brother', 'sister', 'father'], ans: 'sister' },
+          { q: 'In the morning, we say "Good ___!"', opts: ['morning', 'night', 'bye'], ans: 'morning' },
+          { q: 'I carry my books in my school ___.', opts: ['desk', 'bag', 'board'], ans: 'bag' },
+          { q: 'My father\'s son is my ___.', opts: ['sister', 'brother', 'mother'], ans: 'brother' },
+          { q: 'We write in our notebook with a ___.', opts: ['pencil', 'chair', 'door'], ans: 'pencil' },
+          { q: '"How are you?" — "I am ___, thank you."', opts: ['fine', 'seven', 'book'], ans: 'fine' },
+          { q: 'In class, I sit on my ___.', opts: ['ruler', 'chair', 'eraser'], ans: 'chair' },
+          { q: 'My mother\'s mother is my ___.', opts: ['grandfather', 'grandmother', 'aunt'], ans: 'grandmother' },
+          { q: 'We use an ___ to erase a pencil mistake.', opts: ['eraser', 'apple', 'bag'], ans: 'eraser' },
+          { q: '"Nice to ___ you!"', opts: ['eat', 'meet', 'sit'], ans: 'meet' },
+          { q: 'Who teaches us in the classroom?', opts: ['teacher', 'sister', 'ruler'], ans: 'teacher' },
+          { q: 'My father\'s father is my ___.', opts: ['brother', 'grandfather', 'mother'], ans: 'grandfather' },
+          { q: 'We read stories from a ___.', opts: ['book', 'desk', 'chair'], ans: 'book' },
+          { q: 'Before sleeping, we say "Good ___!"', opts: ['morning', 'afternoon', 'night'], ans: 'night' },
+          { q: 'I put my pencil and eraser in my pencil ___.', opts: ['case', 'chair', 'window'], ans: 'case' },
+          { q: '"___ is your name?"', opts: ['Who', 'What', 'Where'], ans: 'What' },
+          { q: 'The teacher writes on the white ___.', opts: ['board', 'bag', 'shoe'], ans: 'board' },
+          { q: 'When we leave school, we say "___!"', opts: ['Hello', 'Goodbye', 'Please'], ans: 'Goodbye' }
+        ],
+        'unit-2': [
+          { q: 'I see with my ___.', opts: ['ears', 'eyes', 'nose'], ans: 'eyes' },
+          { q: 'The cedar tree on the Lebanese flag is ___.', opts: ['green', 'yellow', 'blue'], ans: 'green' },
+          { q: 'Ten + two = ___', opts: ['eleven', 'twelve', 'twenty'], ans: 'twelve' },
+          { q: 'I hear music with my ___.', opts: ['eyes', 'ears', 'mouth'], ans: 'ears' },
+          { q: 'What color is the bright sun?', opts: ['yellow', 'black', 'purple'], ans: 'yellow' },
+          { q: 'How many fingers do we have on two hands?', opts: ['five', 'ten', 'twenty'], ans: 'ten' },
+          { q: 'I smell a flower with my ___.', opts: ['nose', 'ears', 'hands'], ans: 'nose' },
+          { q: 'What color is snow?', opts: ['black', 'white', 'orange'], ans: 'white' },
+          { q: 'Fifteen + five = ___', opts: ['eighteen', 'nineteen', 'twenty'], ans: 'twenty' },
+          { q: 'I eat and speak with my ___.', opts: ['mouth', 'hair', 'feet'], ans: 'mouth' },
+          { q: 'What color is the clear daytime sky?', opts: ['blue', 'red', 'brown'], ans: 'blue' },
+          { q: 'Nine + six = ___', opts: ['fourteen', 'fifteen', 'sixteen'], ans: 'fifteen' },
+          { q: 'I kick a football with my ___.', opts: ['hands', 'ears', 'feet'], ans: 'feet' },
+          { q: 'Red + yellow makes ___.', opts: ['orange', 'green', 'blue'], ans: 'orange' },
+          { q: 'How many eyes does a person have?', opts: ['one', 'two', 'four'], ans: 'two' },
+          { q: 'Eight + five = ___', opts: ['twelve', 'thirteen', 'fourteen'], ans: 'thirteen' },
+          { q: 'I clap my ___ when I am happy.', opts: ['hands', 'nose', 'ears'], ans: 'hands' },
+          { q: 'What color is a ripe tomato?', opts: ['red', 'blue', 'white'], ans: 'red' },
+          { q: 'Twenty - one = ___', opts: ['eighteen', 'nineteen', 'seventeen'], ans: 'nineteen' },
+          { q: 'My hair is on top of my ___.', opts: ['head', 'hand', 'foot'], ans: 'head' }
+        ],
+        'unit-3': [
+          { q: 'I eat ___ apple every morning.', opts: ['a', 'an'], ans: 'an' },
+          { q: 'I ___ seven years old.', opts: ['am', 'is', 'are'], ans: 'am' },
+          { q: 'One book, three ___.', opts: ['book', 'books'], ans: 'books' },
+          { q: 'Which word has the short "a" sound?', opts: ['cat', 'pen', 'dog'], ans: 'cat' },
+          { q: 'She ___ my best friend.', opts: ['am', 'is', 'are'], ans: 'is' },
+          { q: 'I have ___ red pencil.', opts: ['a', 'an'], ans: 'a' },
+          { q: 'Which word has the short "e" sound?', opts: ['sun', 'pen', 'sit'], ans: 'pen' },
+          { q: 'They ___ in Grade 2.', opts: ['am', 'is', 'are'], ans: 'are' },
+          { q: 'Look! That is ___ orange.', opts: ['a', 'an'], ans: 'an' },
+          { q: 'Which word has the short "i" sound?', opts: ['sit', 'cat', 'dog'], ans: 'sit' },
+          { q: 'He ___ a good student.', opts: ['am', 'is', 'are'], ans: 'is' },
+          { q: 'One pen, five ___.', opts: ['pen', 'pens'], ans: 'pens' },
+          { q: 'Which word has the short "o" sound?', opts: ['dog', 'sun', 'pen'], ans: 'dog' },
+          { q: 'We ___ happy today.', opts: ['am', 'is', 'are'], ans: 'are' },
+          { q: 'This is ___ umbrella.', opts: ['a', 'an'], ans: 'an' },
+          { q: 'Which word has the short "u" sound?', opts: ['sun', 'sit', 'cat'], ans: 'sun' },
+          { q: 'It ___ a sunny day.', opts: ['am', 'is', 'are'], ans: 'is' },
+          { q: 'One apple, two ___.', opts: ['apple', 'apples'], ans: 'apples' },
+          { q: 'Ali has ___ blue bag.', opts: ['a', 'an'], ans: 'a' },
+          { q: '___ you ready for class?', opts: ['Am', 'Is', 'Are'], ans: 'Are' }
+        ],
+        'unit-4': [
+          { q: 'In "Ali eats an apple", which word is the Verb (الفعل)?', opts: ['Ali', 'eats', 'apple'], ans: 'eats' },
+          { q: 'In "Maya reads a book", who is the Subject (الفاعل)?', opts: ['Maya', 'reads', 'book'], ans: 'Maya' },
+          { q: 'In "The dog chases the ball", what is the Object (المفعول به)?', opts: ['dog', 'chases', 'ball'], ans: 'ball' },
+          { q: 'In "The cat drinks milk", which word is the Verb (الفعل)?', opts: ['cat', 'drinks', 'milk'], ans: 'drinks' },
+          { q: 'In "Rami kicks the ball", who is the Subject (الفاعل)?', opts: ['Rami', 'kicks', 'ball'], ans: 'Rami' },
+          { q: 'In "Sara writes a letter", what is the Object (المفعول به)?', opts: ['Sara', 'writes', 'letter'], ans: 'letter' },
+          { q: 'Which word is a Verb (action word)?', opts: ['jumps', 'desk', 'blue'], ans: 'jumps' },
+          { q: 'In "Mom cooks dinner", who is the Subject (الفاعل)?', opts: ['Mom', 'cooks', 'dinner'], ans: 'Mom' },
+          { q: 'In "Dad drives a car", what is the Object (المفعول به)?', opts: ['Dad', 'drives', 'car'], ans: 'car' },
+          { q: 'In "The boy opens the door", which word is the Verb (الفعل)?', opts: ['boy', 'opens', 'door'], ans: 'opens' },
+          { q: 'Complete with a Verb: "Ali ___ his homework."', opts: ['does', 'book', 'pencil'], ans: 'does' },
+          { q: 'Complete with an Object: "Maya eats ___."', opts: ['runs', 'a banana', 'jumps'], ans: 'a banana' },
+          { q: 'Complete with a Subject: "___ plays football."', opts: ['Reads', 'Karim', 'Under'], ans: 'Karim' },
+          { q: 'In "We love our school", which word is the Verb (الفعل)?', opts: ['We', 'love', 'school'], ans: 'love' },
+          { q: 'In "The bird builds a nest", what is the Object (المفعول به)?', opts: ['bird', 'builds', 'nest'], ans: 'nest' },
+          { q: 'In "Nadia draws a sun", who is the Subject (الفاعل)?', opts: ['Nadia', 'draws', 'sun'], ans: 'Nadia' },
+          { q: 'Which word is a Verb (action word)?', opts: ['runs', 'apple', 'chair'], ans: 'runs' },
+          { q: 'In "The teacher helps Ali", what is the Object (المفعول به)?', opts: ['teacher', 'helps', 'Ali'], ans: 'Ali' },
+          { q: 'In "I wash my hands", which word is the Verb (الفعل)?', opts: ['I', 'wash', 'hands'], ans: 'wash' },
+          { q: 'In "The girl carries a bag", who is the Subject (الفاعل)?', opts: ['girl', 'carries', 'bag'], ans: 'girl' }
+        ]
+      };
+
+      var PAGE_SIZE = 5;
+      var currentPage = { 'unit-1': 0, 'unit-2': 0, 'unit-3': 0, 'unit-4': 0 };
+      var userState = {}; // key: unit + ':' + index -> { choice, solved }
+
       var scoreDisplay = document.getElementById('score-display');
-      var quizCards = document.querySelectorAll('.quiz-card');
       var resetBtn = document.getElementById('reset-quiz-btn');
 
-      function updateScore() {
-        var correctCount = document.querySelectorAll('.quiz-card[data-solved="true"]').length;
-        scoreDisplay.textContent = correctCount + ' / 12';
+      function updateScores() {
+        var totalSolved = 0;
+        Object.keys(QUIZ_BANK).forEach(function (unit) {
+          var unitSolved = 0;
+          for (var i = 0; i < QUIZ_BANK[unit].length; i++) {
+            var st = userState[unit + ':' + i];
+            if (st && st.solved) unitSolved++;
+          }
+          totalSolved += unitSolved;
+          var unitEl = document.querySelector('.unit-score[data-unit="' + unit + '"]');
+          if (unitEl) unitEl.textContent = unitSolved + ' / 20';
+        });
+        scoreDisplay.textContent = totalSolved + ' / 80';
       }
 
-      quizCards.forEach(function (card) {
-        var answer = card.getAttribute('data-answer');
-        var feedback = card.querySelector('.quiz-feedback');
-        var opts = card.querySelectorAll('.quiz-opt');
+      function renderUnitQuiz(unit) {
+        var container = document.querySelector('.quiz-list[data-unit="' + unit + '"]');
+        if (!container) return;
+        var page = currentPage[unit] || 0;
+        var start = page * PAGE_SIZE;
+        var items = QUIZ_BANK[unit].slice(start, start + PAGE_SIZE);
 
-        opts.forEach(function (btn) {
-          btn.addEventListener('click', function () {
-            var choice = btn.getAttribute('data-choice');
-            opts.forEach(function (b) {
-              b.classList.remove('bg-light-success', 'text-light-on-success', 'bg-light-error', 'text-light-on-error');
-              b.classList.add('bg-light-surface-container', 'text-light-on-surface');
-            });
-            feedback.classList.remove('hidden', 'text-light-success', 'text-light-error');
+        container.innerHTML = '';
 
-            if (choice === answer) {
-              btn.classList.remove('bg-light-surface-container', 'text-light-on-surface');
-              btn.classList.add('bg-light-success', 'text-light-on-success');
-              card.setAttribute('data-solved', 'true');
+        items.forEach(function (item, offset) {
+          var qIndex = start + offset;
+          var key = unit + ':' + qIndex;
+          var st = userState[key] || {};
+
+          var card = document.createElement('article');
+          card.className = 'quiz-card bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-sm';
+
+          var p = document.createElement('p');
+          p.className = 'font-title text-title-md text-light-on-surface';
+          p.setAttribute('data-design-text-token', 'title-md');
+          p.textContent = (qIndex + 1) + '. ' + item.q;
+          card.appendChild(p);
+
+          var grid = document.createElement('div');
+          grid.className = 'grid gap-gutter-xs ' + (item.opts.length === 2 ? 'grid-cols-2' : 'grid-cols-3');
+
+          var feedback = document.createElement('p');
+          feedback.className = 'quiz-feedback font-body text-body-md';
+          feedback.setAttribute('data-design-text-token', 'body-md');
+
+          if (st.choice) {
+            if (st.solved) {
               feedback.textContent = 'Great job! إجابة صحيحة';
               feedback.classList.add('text-light-success');
             } else {
-              btn.classList.remove('bg-light-surface-container', 'text-light-on-surface');
-              btn.classList.add('bg-light-error', 'text-light-on-error');
-              card.removeAttribute('data-solved');
               feedback.textContent = 'Try again — حاول مرة أخرى';
               feedback.classList.add('text-light-error');
             }
-            updateScore();
+          } else {
+            feedback.classList.add('hidden', 'text-light-on-surface-variant');
+          }
+
+          item.opts.forEach(function (opt) {
+            var btn = document.createElement('button');
+            btn.type = 'button';
+            var isSelected = st.choice === opt;
+            var baseCls = 'quiz-opt px-gutter-sm py-gutter-xs rounded font-label text-label-lg transition-colors duration-state-change ';
+            if (isSelected && st.solved) {
+              btn.className = baseCls + 'bg-light-success text-light-on-success';
+            } else if (isSelected && !st.solved) {
+              btn.className = baseCls + 'bg-light-error text-light-on-error';
+            } else {
+              btn.className = baseCls + 'bg-light-surface-container text-light-on-surface hover:bg-light-surface-container-high';
+            }
+            var span = document.createElement('span');
+            span.setAttribute('data-design-text-token', 'label-lg');
+            span.textContent = opt;
+            btn.appendChild(span);
+
+            btn.addEventListener('click', function () {
+              userState[key] = { choice: opt, solved: opt === item.ans };
+              renderUnitQuiz(unit);
+              updateScores();
+            });
+
+            grid.appendChild(btn);
           });
+
+          card.appendChild(grid);
+          card.appendChild(feedback);
+          container.appendChild(card);
+        });
+      }
+
+      // Page button handlers
+      var pageBtns = document.querySelectorAll('.quiz-page-btn');
+      pageBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var unit = btn.getAttribute('data-unit');
+          var page = parseInt(btn.getAttribute('data-page'), 10);
+          currentPage[unit] = page;
+
+          document.querySelectorAll('.quiz-page-btn[data-unit="' + unit + '"]').forEach(function (b) {
+            var active = b === btn;
+            if (active) {
+              b.classList.remove('bg-light-surface-container', 'text-light-on-surface-variant', 'hover:bg-light-surface-container-high');
+              b.classList.add('bg-light-primary', 'text-light-on-primary');
+            } else {
+              b.classList.remove('bg-light-primary', 'text-light-on-primary');
+              b.classList.add('bg-light-surface-container', 'text-light-on-surface-variant', 'hover:bg-light-surface-container-high');
+            }
+          });
+
+          renderUnitQuiz(unit);
         });
       });
 
       if (resetBtn) {
         resetBtn.addEventListener('click', function () {
-          quizCards.forEach(function (card) {
-            card.removeAttribute('data-solved');
-            var feedback = card.querySelector('.quiz-feedback');
-            feedback.classList.add('hidden');
-            feedback.textContent = '';
-            card.querySelectorAll('.quiz-opt').forEach(function (b) {
-              b.classList.remove('bg-light-success', 'text-light-on-success', 'bg-light-error', 'text-light-on-error');
-              b.classList.add('bg-light-surface-container', 'text-light-on-surface');
-            });
+          userState = {};
+          Object.keys(QUIZ_BANK).forEach(function (unit) {
+            renderUnitQuiz(unit);
           });
-          updateScore();
+          updateScores();
+        });
+      }
+
+      // Initial render for all 4 units
+      Object.keys(QUIZ_BANK).forEach(function (unit) {
+        renderUnitQuiz(unit);
+      });
+      updateScores();
+
+      // Smart Whiteboard & Review Logic
+      var canvas = document.getElementById('smart-board-canvas');
+      var ctx = canvas ? canvas.getContext('2d') : null;
+      var sentenceSelect = document.getElementById('board-sentence-select');
+      var targetLabel = document.getElementById('board-target-sentence');
+      var listenBtn = document.getElementById('board-listen-btn');
+      var traceBtn = document.getElementById('board-trace-btn');
+      var undoBtn = document.getElementById('board-undo-btn');
+      var clearBtn = document.getElementById('board-clear-btn');
+      var inkBtns = document.querySelectorAll('.board-ink-btn');
+      var typedInput = document.getElementById('board-typed-input');
+      var checkBtn = document.getElementById('board-check-btn');
+      var compareBtn = document.getElementById('board-compare-btn');
+      var reviewBox = document.getElementById('board-review-result');
+      var wordDiff = document.getElementById('board-word-diff');
+      var reviewMsg = document.getElementById('board-review-msg');
+      var handwritingMsg = document.getElementById('board-handwriting-msg');
+
+      var strokes = [];
+      var currentStroke = null;
+      var isDrawing = false;
+      var inkColor = '#003634';
+      var showTrace = true;
+      var showCompare = false;
+
+      function speakText(text) {
+        if (text && 'speechSynthesis' in window) {
+          try {
+            window.speechSynthesis.cancel();
+            var u = new SpeechSynthesisUtterance(text);
+            u.lang = 'en-US';
+            u.rate = 0.85;
+            window.speechSynthesis.speak(u);
+          } catch (e) {}
+        }
+      }
+
+      function drawBoard() {
+        if (!ctx || !canvas) return;
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+        // Ruled primary notebook lines
+        ctx.save();
+        ctx.strokeStyle = '#C0C8C7';
+        ctx.lineWidth = 1;
+        [75, 120, 165].forEach(function (y, idx) {
+          ctx.beginPath();
+          if (idx === 1) ctx.setLineDash([6, 6]);
+          else ctx.setLineDash([]);
+          ctx.moveTo(24, y);
+          ctx.lineTo(canvas.width - 24, y);
+          ctx.stroke();
+        });
+        ctx.setLineDash([]);
+
+        // Trace or compare guide text
+        if (showTrace || showCompare) {
+          ctx.font = '500 40px Commissioner, sans-serif';
+          ctx.fillStyle = showCompare ? 'rgba(153, 70, 38, 0.35)' : 'rgba(64, 72, 72, 0.18)';
+          ctx.fillText(targetLabel.textContent, 36, 156);
+        }
+        ctx.restore();
+
+        // Draw user strokes
+        strokes.forEach(function (s) {
+          if (s.points.length < 2) return;
+          ctx.save();
+          ctx.strokeStyle = s.color;
+          ctx.lineWidth = 4;
+          ctx.lineCap = 'round';
+          ctx.lineJoin = 'round';
+          ctx.beginPath();
+          ctx.moveTo(s.points[0].x, s.points[0].y);
+          for (var i = 1; i < s.points.length; i++) {
+            ctx.lineTo(s.points[i].x, s.points[i].y);
+          }
+          ctx.stroke();
+          ctx.restore();
+        });
+      }
+
+      function getCanvasPoint(e) {
+        var rect = canvas.getBoundingClientRect();
+        var scaleX = canvas.width / rect.width;
+        var scaleY = canvas.height / rect.height;
+        var clientX = e.touches ? e.touches[0].clientX : e.clientX;
+        var clientY = e.touches ? e.touches[0].clientY : e.clientY;
+        return { x: (clientX - rect.left) * scaleX, y: (clientY - rect.top) * scaleY };
+      }
+
+      if (canvas) {
+        canvas.addEventListener('pointerdown', function (e) {
+          isDrawing = true;
+          currentStroke = { color: inkColor, points: [getCanvasPoint(e)] };
+          strokes.push(currentStroke);
+          drawBoard();
+        });
+        canvas.addEventListener('pointermove', function (e) {
+          if (!isDrawing || !currentStroke) return;
+          currentStroke.points.push(getCanvasPoint(e));
+          drawBoard();
+        });
+        window.addEventListener('pointerup', function () {
+          isDrawing = false;
+          currentStroke = null;
+        });
+        drawBoard();
+      }
+
+      if (sentenceSelect) {
+        sentenceSelect.addEventListener('change', function () {
+          targetLabel.textContent = sentenceSelect.value;
+          strokes = [];
+          showCompare = false;
+          if (reviewBox) reviewBox.classList.add('hidden');
+          drawBoard();
+        });
+      }
+
+      if (listenBtn) {
+        listenBtn.addEventListener('click', function () {
+          speakText(targetLabel.textContent);
+        });
+      }
+
+      if (traceBtn) {
+        traceBtn.addEventListener('click', function () {
+          showTrace = !showTrace;
+          traceBtn.setAttribute('aria-pressed', showTrace ? 'true' : 'false');
+          if (showTrace) {
+            traceBtn.classList.remove('bg-light-surface-container', 'text-light-on-surface');
+            traceBtn.classList.add('bg-light-primary', 'text-light-on-primary');
+          } else {
+            traceBtn.classList.remove('bg-light-primary', 'text-light-on-primary');
+            traceBtn.classList.add('bg-light-surface-container', 'text-light-on-surface');
+          }
+          drawBoard();
+        });
+      }
+
+      inkBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          inkColor = btn.getAttribute('data-ink');
+          inkBtns.forEach(function (b) { b.classList.remove('border', 'border-light-primary'); });
+          btn.classList.add('border', 'border-light-primary');
+        });
+      });
+
+      if (undoBtn) {
+        undoBtn.addEventListener('click', function () {
+          strokes.pop();
+          drawBoard();
+        });
+      }
+
+      if (clearBtn) {
+        clearBtn.addEventListener('click', function () {
+          strokes = [];
+          showCompare = false;
+          drawBoard();
+        });
+      }
+
+      if (compareBtn) {
+        compareBtn.addEventListener('click', function () {
+          showCompare = !showCompare;
+          drawBoard();
+        });
+      }
+
+      if (checkBtn) {
+        checkBtn.addEventListener('click', function () {
+          var target = targetLabel.textContent.trim();
+          var typed = (typedInput.value || '').trim();
+          reviewBox.classList.remove('hidden');
+          wordDiff.innerHTML = '';
+
+          if (!typed) {
+            reviewMsg.textContent = 'Write the sentence in the box above first, then click Check & Speak.';
+            handwritingMsg.textContent = strokes.length > 0
+              ? 'أحسنت في الكتابة على السبورة! اكتب الجملة في الخانة للتدقيق الإملائي.'
+              : 'اكتب الجملة على السبورة أولاً ثم جرب التدقيق.';
+            speakText(target);
+            return;
+          }
+
+          var targetWords = target.replace(/[.!?]/g, '').split(/\s+/);
+          var typedWords = typed.replace(/[.!?]/g, '').split(/\s+/);
+          var allGood = true;
+
+          targetWords.forEach(function (tw, idx) {
+            var uw = typedWords[idx] || '';
+            var chip = document.createElement('span');
+            chip.setAttribute('data-design-text-token', 'label-md');
+            if (uw === tw) {
+              chip.className = 'px-gutter-sm py-gutter-xs rounded bg-light-success text-light-on-success font-label text-label-md';
+              chip.textContent = uw;
+            } else {
+              allGood = false;
+              chip.className = 'px-gutter-sm py-gutter-xs rounded bg-light-error text-light-on-error font-label text-label-md';
+              chip.textContent = (uw || '___') + ' → ' + tw;
+            }
+            wordDiff.appendChild(chip);
+          });
+
+          var endsWithPeriod = /[.!?]$/.test(typed);
+          if (!endsWithPeriod) allGood = false;
+
+          if (allGood && typedWords.length === targetWords.length) {
+            reviewMsg.textContent = 'Perfect! Capital letter, spelling, and period are all correct.';
+            handwritingMsg.textContent = 'ممتاز يا علي! الجملة صحيحة إملائياً ونحوياً.';
+            speakText('Great job Ali! ' + target);
+          } else {
+            var tips = [];
+            if (typed[0] && typed[0] !== typed[0].toUpperCase()) tips.push('Start with a capital letter');
+            if (!endsWithPeriod) tips.push('End with a period (.)');
+            reviewMsg.textContent = tips.length ? tips.join(' · ') : 'Check the highlighted words above.';
+            handwritingMsg.textContent = 'تأكد من الحرف الكبير في البداية والنقطة في النهاية، واستمع للنطق الصحيح.';
+            speakText(target);
+          }
         });
       }
     })();
