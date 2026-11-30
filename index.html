@@ -610,18 +610,19 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           <!-- Sentence Prompt Bar -->
           <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md flex flex-wrap items-center justify-between gap-gutter-sm">
             <div class="flex flex-col gap-gutter-xs">
-              <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Target sentence</span>
-              <span class="font-title text-title-lg text-light-primary" id="board-target-sentence" data-design-text-token="title-lg">Ali reads a book.</span>
+              <span class="font-label text-label-md text-light-on-surface-variant" id="board-sentence-counter" data-design-text-token="label-md">Sentence 1 of 80</span>
+              <span class="font-title text-title-lg text-light-primary" id="board-target-sentence" data-design-text-token="title-lg">What is your name?</span>
             </div>
 
             <div class="flex flex-wrap items-center gap-gutter-xs">
-              <select id="board-sentence-select" aria-label="Choose a sentence to practice" class="rounded bg-light-surface-container-low border border-light-outline-variant px-gutter-sm py-gutter-xs font-body text-body-md text-light-on-surface focus:ring-light-primary focus:border-light-primary">
-                <option value="Ali reads a book.">Ali reads a book.</option>
-                <option value="I am seven years old.">I am seven years old.</option>
-                <option value="The cat drinks milk.">The cat drinks milk.</option>
-                <option value="I have a red pen.">I have a red pen.</option>
-                <option value="Maya draws a sun.">Maya draws a sun.</option>
+              <button type="button" id="board-prev-btn" aria-label="Previous sentence" class="inline-flex items-center justify-center w-8 h-8 rounded bg-light-surface-container text-light-on-surface hover:bg-light-surface-container-high">
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">chevron_left</span>
+              </button>
+              <select id="board-sentence-select" aria-label="Choose a sentence to practice" class="max-w-xs rounded bg-light-surface-container-low border border-light-outline-variant px-gutter-sm py-gutter-xs font-body text-body-md text-light-on-surface focus:ring-light-primary focus:border-light-primary">
               </select>
+              <button type="button" id="board-next-btn" aria-label="Next sentence" class="inline-flex items-center justify-center w-8 h-8 rounded bg-light-surface-container text-light-on-surface hover:bg-light-surface-container-high">
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">chevron_right</span>
+              </button>
 
               <button type="button" id="board-listen-btn" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded bg-light-primary text-light-on-primary font-label text-label-md hover:bg-light-primary-container">
                 <span class="material-symbols-outlined text-[16px]" aria-hidden="true">volume_up</span>
@@ -981,11 +982,14 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       });
       updateScores();
 
-      // Smart Whiteboard & Review Logic
+      // Smart Whiteboard & Review Logic (80 solved sentences from QUIZ_BANK)
       var canvas = document.getElementById('smart-board-canvas');
       var ctx = canvas ? canvas.getContext('2d') : null;
       var sentenceSelect = document.getElementById('board-sentence-select');
       var targetLabel = document.getElementById('board-target-sentence');
+      var sentenceCounter = document.getElementById('board-sentence-counter');
+      var prevBtn = document.getElementById('board-prev-btn');
+      var nextBtn = document.getElementById('board-next-btn');
       var listenBtn = document.getElementById('board-listen-btn');
       var traceBtn = document.getElementById('board-trace-btn');
       var undoBtn = document.getElementById('board-undo-btn');
@@ -999,6 +1003,68 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       var reviewMsg = document.getElementById('board-review-msg');
       var handwritingMsg = document.getElementById('board-handwriting-msg');
 
+      var UNIT_LABELS = {
+        'unit-1': 'Unit 1: Family & School (20)',
+        'unit-2': 'Unit 2: Colors, Numbers & Body (20)',
+        'unit-3': 'Unit 3: Phonics & Grammar (20)',
+        'unit-4': 'Unit 4: Subject · Verb · Object (20)'
+      };
+
+      var SPECIAL_SENTENCES = {
+        'Which one do we use to draw a straight line?': 'We use a ruler.',
+        'Who teaches us in the classroom?': 'The teacher teaches us.',
+        'What color is the bright sun?': 'The bright sun is yellow.',
+        'How many fingers do we have on two hands?': 'We have ten fingers.',
+        'What color is snow?': 'Snow is white.',
+        'What color is the clear daytime sky?': 'The daytime sky is blue.',
+        'How many eyes does a person have?': 'A person has two eyes.',
+        'What color is a ripe tomato?': 'A ripe tomato is red.',
+        'Which word has the short "a" sound?': 'Cat has a short a sound.',
+        'Which word has the short "e" sound?': 'Pen has a short e sound.',
+        'Which word has the short "i" sound?': 'Sit has a short i sound.',
+        'Which word has the short "o" sound?': 'Dog has a short o sound.',
+        'Which word has the short "u" sound?': 'Sun has a short u sound.'
+      };
+
+      function quizItemToSentence(item) {
+        if (SPECIAL_SENTENCES[item.q]) return SPECIAL_SENTENCES[item.q];
+        if (item.q.indexOf('Which word is a Verb') === 0) {
+          return item.ans === 'jumps' ? 'The boy jumps high.' : 'Ali runs fast.';
+        }
+        var completeMatch = item.q.match(/^Complete with [^:]+:\s*"([^"]+)"/);
+        if (completeMatch) {
+          return completeMatch[1].replace('___', item.ans);
+        }
+        var inMatch = item.q.match(/^In\s+"([^"]+)"/);
+        if (inMatch) {
+          var s = inMatch[1].trim();
+          return /[.!?]$/.test(s) ? s : s + '.';
+        }
+        var filled = item.q.replace('___', item.ans).replace(/"/g, '').trim();
+        if (!/[.!?]$/.test(filled)) filled += '.';
+        return filled;
+      }
+
+      var BOARD_SENTENCES = [];
+      if (sentenceSelect) {
+        sentenceSelect.innerHTML = '';
+        Object.keys(QUIZ_BANK).forEach(function (unit) {
+          var group = document.createElement('optgroup');
+          group.label = UNIT_LABELS[unit] || unit;
+          QUIZ_BANK[unit].forEach(function (item, idx) {
+            var sentence = quizItemToSentence(item);
+            var globalIdx = BOARD_SENTENCES.length;
+            BOARD_SENTENCES.push({ unit: unit, sentence: sentence });
+            var opt = document.createElement('option');
+            opt.value = String(globalIdx);
+            opt.textContent = (globalIdx + 1) + '. ' + sentence;
+            group.appendChild(opt);
+          });
+          sentenceSelect.appendChild(group);
+        });
+      }
+
+      var currentBoardIdx = 0;
       var strokes = [];
       var currentStroke = null;
       var isDrawing = false;
@@ -1036,11 +1102,18 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         });
         ctx.setLineDash([]);
 
-        // Trace or compare guide text
+        // Trace or compare guide text (auto-fit to canvas width)
         if (showTrace || showCompare) {
-          ctx.font = '500 40px Commissioner, sans-serif';
+          var text = targetLabel.textContent || '';
+          var fontSize = 40;
+          var maxWidth = canvas.width - 72;
+          ctx.font = '500 ' + fontSize + 'px Commissioner, sans-serif';
+          while (fontSize > 20 && ctx.measureText(text).width > maxWidth) {
+            fontSize -= 2;
+            ctx.font = '500 ' + fontSize + 'px Commissioner, sans-serif';
+          }
           ctx.fillStyle = showCompare ? 'rgba(153, 70, 38, 0.35)' : 'rgba(64, 72, 72, 0.18)';
-          ctx.fillText(targetLabel.textContent, 36, 156);
+          ctx.fillText(text, 36, 156);
         }
         ctx.restore();
 
@@ -1060,6 +1133,22 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           ctx.stroke();
           ctx.restore();
         });
+      }
+
+      function setBoardIndex(idx) {
+        if (!BOARD_SENTENCES.length) return;
+        currentBoardIdx = (idx + BOARD_SENTENCES.length) % BOARD_SENTENCES.length;
+        var entry = BOARD_SENTENCES[currentBoardIdx];
+        if (targetLabel) targetLabel.textContent = entry.sentence;
+        if (sentenceSelect) sentenceSelect.value = String(currentBoardIdx);
+        if (sentenceCounter) {
+          sentenceCounter.textContent = 'Sentence ' + (currentBoardIdx + 1) + ' of ' + BOARD_SENTENCES.length;
+        }
+        strokes = [];
+        showCompare = false;
+        if (reviewBox) reviewBox.classList.add('hidden');
+        if (typedInput) typedInput.value = '';
+        drawBoard();
       }
 
       function getCanvasPoint(e) {
@@ -1087,18 +1176,24 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           isDrawing = false;
           currentStroke = null;
         });
-        drawBoard();
       }
 
       if (sentenceSelect) {
         sentenceSelect.addEventListener('change', function () {
-          targetLabel.textContent = sentenceSelect.value;
-          strokes = [];
-          showCompare = false;
-          if (reviewBox) reviewBox.classList.add('hidden');
-          drawBoard();
+          setBoardIndex(parseInt(sentenceSelect.value, 10) || 0);
         });
       }
+      if (prevBtn) {
+        prevBtn.addEventListener('click', function () {
+          setBoardIndex(currentBoardIdx - 1);
+        });
+      }
+      if (nextBtn) {
+        nextBtn.addEventListener('click', function () {
+          setBoardIndex(currentBoardIdx + 1);
+        });
+      }
+      setBoardIndex(0);
 
       if (listenBtn) {
         listenBtn.addEventListener('click', function () {
